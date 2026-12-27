@@ -1,31 +1,29 @@
-<!-- title:Shop with SPLITi — Partner stores|desc:Browse partner stores where you can pay with SPLITi.|active:shop|body:inner -->
-<section class="phero"><div class="wrap" style="position:relative">
-<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Shop</span></nav>
-<div class="eyebrow">Shop</div>
-<h1 class="disp h1" style="margin-top:18px;font-size:clamp(44px,7vw,104px)">Find your store.</h1>
-<p class="lead" style="max-width:600px;margin-top:24px">Everything you love, split your way. Search partner stores or filter by category.</p>
-<div style="margin-top:36px;position:relative;max-width:560px"><span style="position:absolute;left:20px;top:16px;color:var(--muted)">{{ic:search:22}}</span><label class="sr" for="shopSearch">Search stores</label><input id="shopSearch" class="inp" placeholder="Search stores or categories" style="padding-left:54px;min-height:58px;border-radius:999px"></div>
-<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px" role="group" aria-label="Categories">
-<button class="chipf on" data-cat="all" aria-pressed="true">All</button><button class="chipf" data-cat="Fashion">Fashion</button><button class="chipf" data-cat="Electronics">Electronics</button><button class="chipf" data-cat="Home">Home</button><button class="chipf" data-cat="Beauty">Beauty</button><button class="chipf" data-cat="Sport">Sport</button><button class="chipf" data-cat="Eyewear">Eyewear</button></div>
+<!-- title:Shop with SPLITi · Partner stores|desc:Browse the partner stores where you can split your purchase into 3, 4 or 6 payments.|active:shop|body:inner -->
+
+<section class="top"><div class="panel st">
+<div class="fl" id="float" aria-hidden="true">
+<span data-d="1" style="--x:13%;--y:30%;--w:24%;--ro:-14deg;--wm:42%;--xm:21%;--ym:18.500%"><img src="assets/img/h-sneaker.webp" alt=""></span>
+<span data-d=".9" style="--x:88%;--y:34%;--w:16%;--ro:14deg;--wm:27%;--xm:82%;--ym:18.500%"><img src="assets/img/c-headphones.webp" alt=""></span>
+<span data-d="1.15" style="--x:86%;--y:79%;--w:20%;--ro:-4deg;--wm:42%;--xm:80%;--ym:88%"><img src="assets/img/h-heel.webp" alt=""></span>
+<span data-d=".8" style="--x:13%;--y:80%;--w:17%;--ro:5deg;--wm:38%;--xm:22%;--ym:89%"><img src="assets/img/c-cups.webp" alt=""></span>
+<span data-d=".4" class="dk" style="--x:31%;--y:15%;--w:11%;--ro:-8deg;--bl:3px"><img src="assets/img/c-glasses.webp" alt=""></span>
+<span data-d=".45" class="dk" style="--x:70%;--y:14%;--w:10%;--ro:16deg;--bl:3px"><img src="assets/img/c-watch.webp" alt=""></span>
+<span data-d=".5" class="dk" style="--x:30%;--y:91%;--w:4.500%;--ro:-14deg;--bl:2.500px"><img src="assets/img/c-bottle.webp" alt=""></span>
+<span data-d=".55" class="dk" style="--x:69%;--y:92%;--w:8%;--ro:10deg;--bl:2.500px"><img src="assets/img/c-backpack.webp" alt=""></span>
+</div>
+<div class="st-c"><h1 class="h1" data-split>Find your store.</h1>
+<p class="lead" data-r>Everything you love, split your way. Search partner stores or filter by category.</p>
+<form class="find" role="search" data-r>{{ic:search:24}}<label class="sr" for="shopSearch">Search stores</label><input id="shopSearch" type="search" placeholder="Stores or categories" autocomplete="off"><button class="btn btn-ink btn-sm" type="submit">Search</button></form>
+<div class="cats" role="group" aria-label="Categories" data-r>
+<button class="chipf on" type="button" data-cat="all" aria-pressed="true">All</button><button class="chipf" type="button" data-cat="Fashion" aria-pressed="false">Fashion</button><button class="chipf" type="button" data-cat="Electronics" aria-pressed="false">Electronics</button><button class="chipf" type="button" data-cat="Home" aria-pressed="false">Home</button><button class="chipf" type="button" data-cat="Beauty" aria-pressed="false">Beauty</button><button class="chipf" type="button" data-cat="Sport" aria-pressed="false">Sport</button><button class="chipf" type="button" data-cat="Eyewear" aria-pressed="false">Eyewear</button></div></div>
 </div></section>
 
-<section class="wrap" style="padding-bottom:clamp(72px,10vw,136px)">
-<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px"><h2 class="disp" style="font-size:26px;font-weight:700">Partner stores</h2><span id="shopCount" class="muted mono" style="font-size:14px"></span></div>
-<div id="shopGrid" class="grid" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr))">
-<a class="store" href="checkout.html" data-cat="Fashion" data-name="Atlas Kicks" style="background:var(--blue);color:#fff;text-decoration:none"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Fashion</span><span><span class="nm">Atlas Kicks</span><span style="display:block;font-size:13.5px;opacity:.85;margin-top:6px">Pay in 4 · up to 10,000 MAD</span></span></a>
-<a class="store" href="checkout.html" data-cat="Fashion" data-name="Maison Rif" style="background:var(--ink);color:#fff;text-decoration:none"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Fashion</span><span><span class="nm">Maison Rif</span><span style="display:block;font-size:13.5px;opacity:.85;margin-top:6px">Pay in 3 · Pay in 4</span></span></a>
-<a class="store" href="checkout.html" data-cat="Home" data-name="Medina Home" style="background:var(--mint);color:var(--ink);text-decoration:none"><span class="go" style="background:rgba(28,21,17,.12)">{{ic:arrow:18}}</span><span class="tag" style="align-self:flex-start;background:rgba(28,21,17,.1);color:var(--ink)">Home</span><span><span class="nm">Medina Home</span><span style="display:block;font-size:13.5px;opacity:.8;margin-top:6px">Pay in 4 · Pay in 6</span></span></a>
-<a class="store" href="checkout.html" data-cat="Electronics" data-name="Volta Tech" style="background:#C94A0A;color:#fff;text-decoration:none"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Electronics</span><span><span class="nm">Volta Tech</span><span style="display:block;font-size:13.5px;opacity:.85;margin-top:6px">Pay in 6 · up to 20,000 MAD</span></span></a>
-<a class="store" href="checkout.html" data-cat="Beauty" data-name="Sahara Beauty" style="background:#fff;color:var(--ink);text-decoration:none;border:1px solid var(--line)"><span class="go" style="background:var(--blue-l);color:var(--blue)">{{ic:arrow:18}}</span><span class="tag" style="align-self:flex-start">Beauty</span><span><span class="nm">Sahara Beauty</span><span class="muted" style="display:block;font-size:13.5px;margin-top:6px">Pay in 3 · Pay in 4</span></span></a>
-<a class="store" href="checkout.html" data-cat="Eyewear" data-name="Kasbah Optics" style="background:var(--blue-l);color:var(--ink);text-decoration:none"><span class="go" style="background:#fff;color:var(--blue)">{{ic:arrow:18}}</span><span class="tag" style="align-self:flex-start;background:#fff">Eyewear</span><span><span class="nm">Kasbah Optics</span><span class="muted" style="display:block;font-size:13.5px;margin-top:6px">Pay in 4</span></span></a>
-<a class="store" href="checkout.html" data-cat="Sport" data-name="Rif Run Club" style="background:var(--ink3);color:#fff;text-decoration:none"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Sport</span><span><span class="nm">Rif Run Club</span><span style="display:block;font-size:13.5px;opacity:.85;margin-top:6px">Pay in 3 · Pay in 4</span></span></a>
-<a class="store" href="checkout.html" data-cat="Home" data-name="Zellige &amp; Co" style="background:var(--mint-l);color:var(--ink);text-decoration:none"><span class="go" style="background:#fff;color:var(--mint-d)">{{ic:arrow:18}}</span><span class="tag tag-mint" style="align-self:flex-start">Home</span><span><span class="nm">Zellige &amp; Co</span><span class="muted" style="display:block;font-size:13.5px;margin-top:6px">Pay in 4 · Pay in 6</span></span></a>
-<a class="store" href="checkout.html" data-cat="Electronics" data-name="Pixel Souk" style="background:#EA5C12;color:#fff;text-decoration:none"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Electronics</span><span><span class="nm">Pixel Souk</span><span style="display:block;font-size:13.5px;opacity:.85;margin-top:6px">Pay in 3 · Pay in 6</span></span></a>
-<a class="store" href="checkout.html" data-cat="Beauty" data-name="Argan Atelier" style="background:#fff;color:var(--ink);text-decoration:none;border:1px solid var(--line)"><span class="go" style="background:var(--mint-l);color:var(--mint-d)">{{ic:arrow:18}}</span><span class="tag tag-mint" style="align-self:flex-start">Beauty</span><span><span class="nm">Argan Atelier</span><span class="muted" style="display:block;font-size:13.5px;margin-top:6px">Pay in 3</span></span></a>
-<a class="store" href="checkout.html" data-cat="Fashion" data-name="Kaftan Studio" style="background:#C94A0A;color:#fff;text-decoration:none"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Fashion</span><span><span class="nm">Kaftan Studio</span><span style="display:block;font-size:13.5px;opacity:.85;margin-top:6px">Pay in 4 · Pay in 6</span></span></a>
-<a class="store" href="checkout.html" data-cat="Sport" data-name="Tanja Cycles" style="background:var(--ink);color:#fff;text-decoration:none"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Sport</span><span><span class="nm">Tanja Cycles</span><span style="display:block;font-size:13.5px;opacity:.85;margin-top:6px">Pay in 4 · up to 10,000 MAD</span></span></a>
+<section class="wrap" style="padding-block:clamp(56px,6vw,96px) clamp(84px,10vw,150px)">
+<div class="sg-h"><h2 class="h2" id="shopTitle" style="font-size:clamp(34px,3.600vw,58px)">Partner stores</h2><span id="shopCount" class="muted num" aria-live="polite">12 stores</span></div>
+<div id="shopGrid" class="shop">
+{{include:stores}}
 </div>
-<div id="shopEmpty" style="display:none;text-align:center;padding:64px 0"><h3 class="disp h3">No stores found</h3><p class="muted" style="margin-top:10px">Try another search or category.</p></div>
-<p class="fn">Demo catalogue — partner brands shown are illustrative for the prototype.</p>
-<div class="card card-ink dark rv" style="margin-top:56px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center"><div><h3 class="disp h3">Own a store?</h3><p style="color:var(--muted-d);margin-top:8px">Join SPLITi and get paid upfront.</p></div><a class="btn btn-mint" href="business.html">Become a partner {{ic:arrow:18}}</a></div>
+<div id="shopEmpty" class="empty" hidden><h3 class="h3">No stores found</h3><p>Try another search or category.</p></div>
+<p class="note" style="margin-top:22px">Demo catalogue. The partner brands shown are illustrative for the prototype.</p>
+<div class="own" data-r><div><h2 class="h2" style="font-size:clamp(36px,4.400vw,72px)">Own a store?</h2><p>Join SPLITi and get paid upfront.</p></div><a class="btn btn-tang" href="business.html">Become a partner {{ar}}</a></div>
 </section>

@@ -1,24 +1,15 @@
 <!-- title:SPLITi Help Center|desc:Answers about payments, eligibility, returns and security.|active:help|body:inner -->
-<section class="phero"><div class="wrap" style="position:relative">
-<nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Help</span></nav>
-<div class="eyebrow">Help center</div>
-<h1 class="disp h1" style="margin-top:18px;font-size:clamp(44px,7vw,104px)">How can we help?</h1>
-<div style="margin-top:34px;position:relative;max-width:620px"><span style="position:absolute;left:20px;top:16px;color:var(--muted)">{{ic:search:22}}</span><label class="sr" for="helpSearch">Search help</label><input id="helpSearch" class="inp" placeholder="Search — e.g. late payment, refund, limit" style="padding-left:54px;min-height:58px;border-radius:999px"></div>
-<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px"><button class="chipf on" data-cat="all">All</button><button class="chipf" data-cat="start">Getting started</button><button class="chipf" data-cat="pay">Payments</button><button class="chipf" data-cat="returns">Returns</button><button class="chipf" data-cat="safe">Security</button></div>
+
+<section class="top"><div class="panel hp">
+<h1 class="h1" data-split>How can <br>we help?</h1>
+<form class="find" role="search" data-r>{{ic:search:24}}<label class="sr" for="helpSearch">Search help</label><input id="helpSearch" type="search" placeholder="Late payment, refund, limit" autocomplete="off"><button class="btn btn-ink btn-sm" type="submit">Search</button></form>
+<div class="cats" role="group" aria-label="Topics" data-r><button class="chipf on" type="button" data-cat="all" aria-pressed="true">All</button><button class="chipf" type="button" data-cat="start" aria-pressed="false">Getting started</button><button class="chipf" type="button" data-cat="pay" aria-pressed="false">Payments</button><button class="chipf" type="button" data-cat="returns" aria-pressed="false">Returns</button><button class="chipf" type="button" data-cat="safe" aria-pressed="false">Security</button></div>
 </div></section>
-<section class="wrap" style="padding-bottom:clamp(64px,8vw,112px)"><div id="helpList" class="faq" data-single="false">
-<div class="faq-i" data-cat="start"><button class="faq-b" aria-expanded="false">What is SPLITi?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>SPLITi lets you split a purchase into 3, 4 or 6 interest-free payments at partner stores, online and in-store.</p></div></div></div>
-<div class="faq-i" data-cat="start"><button class="faq-b" aria-expanded="false">Who can use SPLITi?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>Residents aged 18+ with a valid national ID (CIN), a Moroccan phone number and a debit or credit card.</p></div></div></div>
-<div class="faq-i" data-cat="start"><button class="faq-b" aria-expanded="false">How is my spending limit set?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>New users start with a modest limit. It grows as you pay on time, and you can always see it in the app before you shop.</p></div></div></div>
-<div class="faq-i" data-cat="pay"><button class="faq-b" aria-expanded="false">Does SPLITi charge interest?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>No. Every plan is 0% interest. Pay on time and you pay exactly the price you saw at checkout.</p></div></div></div>
-<div class="faq-i" data-cat="pay"><button class="faq-b" aria-expanded="false">When are payments taken?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>The first instalment is charged at checkout. The rest are collected automatically from your saved card on the due dates, with reminders 3 days and 1 day before.</p></div></div></div>
-<div class="faq-i" data-cat="pay"><button class="faq-b" aria-expanded="false">What happens if I miss a payment?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>We retry the payment and pause new purchases until you are back on track. A small, capped late fee may apply and is always shown upfront.</p></div></div></div>
-<div class="faq-i" data-cat="pay"><button class="faq-b" aria-expanded="false">Can I pay early?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>Yes — one tap in the app, any time, with no penalty. Your limit is restored immediately.</p></div></div></div>
-<div class="faq-i" data-cat="returns"><button class="faq-b" aria-expanded="false">Can I return something bought with SPLITi?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>Yes. Once the store processes your return, we refund what you've paid and cancel the remaining payments.</p></div></div></div>
-<div class="faq-i" data-cat="returns"><button class="faq-b" aria-expanded="false">My item never arrived. What now?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>Report it in the app. We pause your upcoming payments while we investigate with the store.</p></div></div></div>
-<div class="faq-i" data-cat="safe"><button class="faq-b" aria-expanded="false">Will applying affect my credit score?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>No. Applying uses a soft check that does not affect your score.</p></div></div></div>
-<div class="faq-i" data-cat="safe"><button class="faq-b" aria-expanded="false">How is my data protected?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>Data is encrypted in transit and at rest, and handled in line with Moroccan data-protection law (Law 09-08). See our <a href="security.html" style="color:var(--blue);font-weight:600">security page</a>.</p></div></div></div>
+
+<section class="wrap" style="padding-block:clamp(48px,5.400vw,88px) clamp(84px,9vw,140px)"><div class="hlist">
+<div id="helpList" class="faq" data-single="false">
+{{include:help-list}}
 </div>
-<div id="helpEmpty" style="display:none;text-align:center;padding:56px 0"><h3 class="disp h3">No results</h3><p class="muted" style="margin-top:10px">Try different words, or contact us below.</p></div>
-<div class="card card-ink dark rv" style="margin-top:56px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center"><div><h3 class="disp h3">Still need help?</h3><p style="color:var(--muted-d);margin-top:8px">Our support team replies within one business day.</p></div><a class="btn btn-mint" href="mailto:hello@spliti.example">{{ic:mail:20}}Email support</a></div>
+<div id="helpEmpty" class="empty" hidden><h2 class="h3">No results</h2><p>Try different words, or contact us below.</p></div></div>
+<div class="own navy ask" data-r><div><h2 class="h2" style="font-size:clamp(36px,4.400vw,72px)">Still need help?</h2><p>Our support team replies within one business day.</p></div><a class="btn btn-tang" href="mailto:hello@spliti.example">{{ic:mail:20}}hello@spliti.example</a><span class="lean"><img src="assets/img/p-man.webp" alt="" width="960" height="961" loading="lazy"></span></div>
 </section>

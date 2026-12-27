@@ -1,73 +1,34 @@
-<!-- title:Checkout demo — Pay with SPLITi|desc:Try the SPLITi checkout flow: verify, choose a plan and split a 2,400 MAD order.|active:|body:inner -->
-<style>
-.opt{width:100%;display:flex;align-items:center;gap:16px;min-height:72px;padding:16px 20px;border-radius:18px;border:1.5px solid var(--line);background:#fff;cursor:pointer;text-align:left;font:500 16px InterV,sans-serif;color:var(--ink);transition:border-color .2s,box-shadow .2s}
-.opt:hover{border-color:var(--ink)}.opt.on{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue);background:#FEF1E8}
-.rad{width:22px;height:22px;border-radius:50%;border:2px solid var(--muted);display:flex;align-items:center;justify-content:center;flex:none}
-.opt.on .rad{border-color:var(--blue)}.opt.on .rad::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--blue)}
-.plan{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:76px;padding:16px 18px;border-radius:18px;border:1.5px solid var(--line);background:#fff;cursor:pointer;text-align:left;font:500 15px InterV,sans-serif;color:var(--ink)}
-.plan:hover{border-color:var(--ink)}.plan.on{border-color:var(--blue);background:var(--blue-l);box-shadow:0 0 0 1px var(--blue)}
-.otp{width:56px;height:62px;border-radius:14px;border:1.5px solid var(--line);text-align:center;font:600 24px 'Mono',monospace;color:var(--ink);background:#fff}
-.otp:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(234,92,18,.14)}
-.modal{animation:pop .5s var(--ease)}@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
-.check{stroke-dasharray:40;stroke-dashoffset:40;animation:ck .6s .25s cubic-bezier(.65,0,.35,1) forwards}@keyframes ck{to{stroke-dashoffset:0}}
-.burst{animation:bu .7s var(--ease)}@keyframes bu{from{transform:scale(.4)}to{transform:scale(1)}}
-.ghostb{background:none;border:0;font:500 14px InterV,sans-serif;color:var(--muted);cursor:pointer;min-height:44px}.ghostb:hover{color:var(--ink)}
-</style>
-<section class="phero" style="padding-bottom:16px"><div class="wrap" style="position:relative">
-<div class="notice" style="margin-bottom:28px"><span>{{ic:flag:20}}</span><span><b>Interactive demo.</b> This simulates a partner store's checkout. Pick SPLITi, then follow the steps — the code is pre-filled. No real payment is made.</span></div>
-</div></section>
-<section class="wrap" id="co" style="padding-bottom:clamp(72px,9vw,120px)"><div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
-<div style="flex:999 1 520px;min-width:0">
-<div class="mono muted" style="font-size:13px;letter-spacing:.08em">ATLAS KICKS · SECURE CHECKOUT</div>
-<h1 class="disp" style="font-size:clamp(36px,4vw,52px);font-weight:700;margin-top:10px">Payment</h1>
-<p class="muted" style="margin-top:8px">Choose how you'd like to pay.</p>
-<div style="display:flex;flex-direction:column;gap:12px;margin-top:30px" role="radiogroup" aria-label="Payment method">
-<button type="button" id="optSplit" class="opt on" role="radio" aria-checked="true"><span class="rad"></span><span style="flex:1"><span style="display:block;font-weight:600">Pay in 4, interest-free</span><span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">4 payments of <span class="mono">600.00 MAD</span> · No fees</span></span><span style="padding:8px 12px;border-radius:10px;background:var(--ink)"><span class="disp" style="font-size:16px;font-weight:800;color:#fff">SPLIT<span style="color:var(--mint)">i</span></span></span></button>
-<button type="button" id="optCard" class="opt" role="radio" aria-checked="false"><span class="rad"></span><span style="flex:1;font-weight:600">Debit or credit card</span><span style="color:var(--muted)">{{ic:card:28}}</span></button>
-<button type="button" class="opt" disabled style="opacity:.55;cursor:not-allowed"><span class="rad" style="border-color:#C9C0B7"></span><span style="flex:1;font-weight:600">Cash on delivery</span><span style="font-size:13px;color:var(--muted)">Unavailable for this order</span></button>
-</div>
-<div id="splitPrev" style="margin-top:20px;padding:20px;border-radius:18px;background:#fff;border:1px solid var(--line);display:flex;gap:8px">
-<div style="flex:1"><div style="height:6px;border-radius:4px;background:var(--mint)"></div><div style="font-size:12px;color:var(--muted);margin-top:8px">Today</div><div class="mono" style="font-size:14px;font-weight:600">600.00</div></div>
-<div style="flex:1"><div style="height:6px;border-radius:4px;background:#E4DED5"></div><div style="font-size:12px;color:var(--muted);margin-top:8px">2 weeks</div><div class="mono" style="font-size:14px;font-weight:600">600.00</div></div>
-<div style="flex:1"><div style="height:6px;border-radius:4px;background:#E4DED5"></div><div style="font-size:12px;color:var(--muted);margin-top:8px">4 weeks</div><div class="mono" style="font-size:14px;font-weight:600">600.00</div></div>
-<div style="flex:1"><div style="height:6px;border-radius:4px;background:#E4DED5"></div><div style="font-size:12px;color:var(--muted);margin-top:8px">6 weeks</div><div class="mono" style="font-size:14px;font-weight:600">600.00</div></div></div>
-<div style="margin-top:30px;max-width:420px"><button type="button" id="cta" class="btn btn-blue btn-block" style="min-height:58px"><span id="ctaLabel">Continue with SPLITi</span>{{ic:arrow:18}}</button></div>
-</div>
-<aside class="card" style="flex:1 1 340px;min-width:0;align-self:flex-start">
-<h2 style="font-size:16px;font-weight:600">Order summary</h2>
-<div style="display:flex;gap:16px;margin-top:22px;align-items:center"><div style="width:76px;height:76px;border-radius:16px;background:linear-gradient(150deg,var(--ink2),var(--ink));display:flex;align-items:center;justify-content:center;color:var(--mint)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16l3-6 4 2 3-3 4 4h4a2 2 0 012 2v1H2z"/><path d="M2 19h20"/></svg></div><div style="flex:1"><div style="font-weight:600;font-size:15px">Runner One — Navy</div><div style="font-size:13px;color:var(--muted);margin-top:4px">Size 42 · Qty 1</div></div><div class="mono" style="font-size:15px;font-weight:600">2,350.00</div></div>
-<div style="height:1px;background:var(--line);margin:22px 0"></div>
-<div style="display:flex;justify-content:space-between;font-size:14px;color:var(--muted)"><span>Subtotal</span><span class="mono">2,350.00</span></div>
-<div style="display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:10px"><span>Delivery</span><span class="mono">50.00</span></div>
-<div style="height:1px;background:var(--line);margin:22px 0"></div>
-<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-weight:600">Total</span><span class="mono" style="font-size:24px;font-weight:600">2,400.00 <span style="font-size:13px;color:var(--muted)">MAD</span></span></div>
-</aside>
+<!-- title:Checkout demo · Pay with SPLITi|desc:Try the SPLITi checkout: verify, choose a plan and split a 2,400 MAD order. No real payment is made.|active:|body:flat -->
 
-<!-- modal -->
-<div id="modal" style="display:none;position:fixed;inset:0;z-index:80;background:rgba(28,21,17,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);align-items:flex-start;justify-content:center;padding:clamp(24px,8vh,80px) 16px;overflow:auto">
-<div class="modal" role="dialog" aria-modal="true" aria-label="Pay with SPLITi" style="width:440px;max-width:100%;background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--sh-2)">
-<div style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px;background:var(--ink);color:#fff"><span class="disp" style="font-size:22px;font-weight:800">SPLIT<span style="color:var(--mint)">i</span></span>
-<div style="display:flex;gap:6px" aria-hidden="true"><span id="dot1" style="height:6px;border-radius:4px;transition:all .3s"></span><span id="dot2" style="height:6px;border-radius:4px;transition:all .3s"></span><span id="dot3" style="height:6px;border-radius:4px;transition:all .3s"></span></div>
-<button type="button" class="closeM" aria-label="Close" style="width:44px;height:44px;margin:-10px -12px -10px 0;border:0;background:none;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center">{{ic:close:20}}</button></div>
+<section class="wrap co" id="co">
+<div class="notice">{{ic:flag:22}}<span><b>Interactive demo.</b> This simulates a partner store's checkout. Pick SPLITi, then follow the steps. The code is pre-filled and no real payment is made.</span></div>
+<span class="wm wm-1" style="font-size:24px;margin-top:30px"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 20L8.500 5l4 7.600L15 8.500 23 20z"/></svg>ATLAS KICKS</span>
+<div class="co-g"><div>
+<h1>Payment</h1><p class="muted" style="margin-top:10px;font-size:18px">Choose how you'd like to pay.</p>
+<div style="display:grid;gap:10px;margin-top:26px" role="radiogroup" aria-label="Payment method">
+<button type="button" id="optSplit" class="opt on" role="radio" aria-checked="true"><span class="rad"></span><span>Pay in 4, interest-free<small class="num">4 payments of 600.00 MAD, no fees</small></span>{{mark:44}}</button>
+<button type="button" id="optCard" class="opt" role="radio" aria-checked="false"><span class="rad"></span><span>Debit or credit card</span>{{ic:card:30}}</button>
+<button type="button" class="opt" disabled><span class="rad"></span><span>Cash on delivery<small>Unavailable for this order</small></span></button></div>
+<div id="splitPrev" class="prev num"><div>Today<b>600.00</b></div><div>2 weeks<b>600.00</b></div><div>4 weeks<b>600.00</b></div><div>6 weeks<b>600.00</b></div></div>
+<button type="button" id="cta" class="btn btn-tang btn-block" style="margin-top:22px;--h:66px;font-size:18px"><span id="ctaLabel">Continue with SPLITi</span>{{ar}}</button>
+<noscript><p class="muted" style="margin-top:16px">This demo needs JavaScript. Turn it on in your browser to walk through the four steps.</p></noscript></div>
+<aside class="sum num" aria-label="Order summary"><span class="sum-p"><img src="assets/img/h-sneaker.webp" alt="Runner One sneaker in white, teal, purple and red"></span>
+<div class="sum-r" style="margin-top:14px;color:var(--ink)"><span><b>Runner One, multicolour</b><br><small class="muted">Size 42 · Qty 1</small><small class="only-m muted">2,350.00 + 50.00 delivery</small></span><b class="no-m">2,350.00</b></div><hr class="no-m">
+<div class="sum-r no-m"><span>Subtotal</span><span>2,350.00</span></div><div class="sum-r no-m"><span>Delivery</span><span>50.00</span></div><hr class="no-m">
+<div class="sum-r" style="color:var(--ink);align-items:baseline"><b>Total</b><b class="h3" style="white-space:nowrap">2,400.00 <small style="font:600 .5em/1 var(--body);letter-spacing:0">MAD</small></b></div></aside></div>
+</section>
 
-<div id="s1" style="padding:32px 28px 28px"><h2 class="disp" style="font-size:30px;font-weight:700">Enter the code</h2>
-<p class="muted" style="margin-top:10px;font-size:15px">We sent a 4-digit code to <b style="color:var(--ink)">+212 6•• ••• 482</b></p>
-<div style="display:flex;gap:10px;margin-top:26px"><input class="otp" inputmode="numeric" maxlength="1" aria-label="Digit 1" value="4"><input class="otp" inputmode="numeric" maxlength="1" aria-label="Digit 2" value="8"><input class="otp" inputmode="numeric" maxlength="1" aria-label="Digit 3" value="2"><input class="otp" inputmode="numeric" maxlength="1" aria-label="Digit 4" value="1"></div>
-<div class="muted" style="font-size:14px;margin-top:16px">Resend in <span id="resend" class="mono">0:24</span></div>
-<button type="button" id="verifyBtn" class="btn btn-blue btn-block" style="margin-top:28px;min-height:56px">Verify</button></div>
-
-<div id="s2" style="padding:32px 28px 28px;display:none"><div style="display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600"><span style="width:24px;height:24px;border-radius:50%;background:var(--mint);display:flex;align-items:center;justify-content:center">{{ic:check:14}}</span>You're approved</div>
-<h2 class="disp" style="font-size:30px;font-weight:700;margin-top:14px">Choose your plan</h2>
-<div id="planList" style="display:flex;flex-direction:column;gap:10px;margin-top:22px"></div>
-<div style="display:flex;align-items:center;gap:12px;margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--bg);font-size:14px">{{ic:card:22}}<span style="flex:1">Visa •••• 4417</span><span style="font-weight:600;color:var(--blue)">Change</span></div>
-<button type="button" id="payBtn" class="btn btn-mint btn-block" style="margin-top:22px;min-height:56px">Pay <span class="dueToday" style="margin:0 4px"></span> MAD today</button>
-<button type="button" id="backBtn" class="ghostb" style="width:100%;margin-top:6px">Back</button></div>
-
-<div id="s3" style="padding:44px 28px 28px;text-align:center;display:none"><div class="burst" style="width:96px;height:96px;margin:0 auto;border-radius:50%;background:var(--mint);display:flex;align-items:center;justify-content:center"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C1511" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="check" d="M5 12l5 5L20 7"/></svg></div>
-<h2 class="disp" style="font-size:34px;font-weight:700;margin-top:26px">Split. Done.</h2>
-<p class="muted" style="margin:10px auto 0;max-width:300px;font-size:15px">Your order is confirmed. Next payment of <b class="mono" style="color:var(--ink)"><span class="dueToday"></span> MAD</b> <span id="nextWhen"></span>.</p>
-<div id="bars" style="display:flex;gap:6px;margin-top:26px"></div>
-<button type="button" class="btn btn-ink btn-block closeM" style="margin-top:28px;min-height:56px">Back to store</button>
-<a href="app.html" style="display:inline-block;margin-top:12px;font-size:14px;font-weight:600;padding:12px;color:var(--blue)">See it in the SPLITi app</a></div>
+<div class="modal" id="modal"><div class="sheet" role="dialog" aria-modal="true" aria-label="Pay with SPLITi, demo">
+<div class="sheet-h">{{mark:42}}<div class="dots" aria-hidden="true"><i id="dot1"></i><i id="dot2"></i><i id="dot3"></i></div><button type="button" class="x closeM" aria-label="Close">{{ic:close:20}}</button></div>
+<div class="stp" id="s1"><h2>Enter the code</h2><p class="muted">We sent a 4-digit code to <b style="color:var(--ink)">+212 6•• ••• 482</b></p>
+<div class="otps"><input class="otp" inputmode="numeric" maxlength="1" aria-label="Digit 1" value="4"><input class="otp" inputmode="numeric" maxlength="1" aria-label="Digit 2" value="8"><input class="otp" inputmode="numeric" maxlength="1" aria-label="Digit 3" value="2"><input class="otp" inputmode="numeric" maxlength="1" aria-label="Digit 4" value="1"></div>
+<p class="muted small">Demo code, already filled in. Resend in <span id="resend" class="num">0:24</span></p>
+<button type="button" id="verifyBtn" class="btn btn-tang btn-block">Verify</button></div>
+<div class="stp" id="s2" hidden><span class="tag tag-mint">{{ic:check:16}}You're approved</span><h2>Choose your plan</h2>
+<div id="planList" role="radiogroup" aria-label="Plan"></div>
+<div class="vis">{{ic:card:24}}<span>Demo card •••• 4417</span></div>
+<button type="button" id="payBtn" class="btn btn-tang btn-block num"><span>Pay <span class="dueToday">600.00</span> MAD today</span></button><button type="button" id="backBtn" class="plain">Back</button></div>
+<div class="stp" id="s3" hidden><div class="okc" id="bars" aria-hidden="true"></div><h2>Split. Done.</h2>
+<p class="muted">Your demo order is confirmed. The next payment of <b class="num" style="color:var(--ink)"><span class="dueToday">600.00</span> MAD</b> <span id="nextWhen">is due in 2 weeks</span>.</p>
+<button type="button" class="btn btn-ink btn-block closeM">Back to store</button><a class="plain" href="app.html">See it in the SPLITi app</a></div>
 </div></div>
-</div></section>

@@ -1,175 +1,104 @@
-<!-- title:SPLITi — Buy now, pay later for Morocco|desc:Split any purchase into 3, 4 or 6 interest-free payments. Approved in seconds, no hidden fees.|active:home|body:home -->
+<!-- title:SPLITi · Buy now, pay later for Morocco|desc:Split any purchase into 3, 4 or 6 payments with 0% interest. Approved in seconds, no hidden fees. Born in Tangier.|active:home|body:home -->
 
-<!-- HERO -->
-<section class="hero" id="top">
-<div class="wrap hero-in">
-<div style="flex:999 1 560px;min-width:0">
-<div class="chip fade"><span class="dot pulse" style="margin-left:2px"></span>Interest-free. Always.</div>
-<h1 class="disp h1" style="margin-top:28px;font-size:clamp(54px,9vw,140px)">
-<span class="line"><span class="rise d1">Want it?</span></span>
-<span class="line"><span class="rise d2">Split it.</span></span>
-<span class="line"><span class="rise d3" style="color:var(--blue)">Smile.</span></span>
-</h1>
-<p class="lead fade" style="max-width:520px;margin-top:30px;animation-delay:.55s">Shop now and pay in 4 interest-free payments. No hidden fees, no surprises — just the things you love, at a pace that suits you.</p>
-<div class="fade" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:38px;animation-delay:.7s">
-<a class="btn btn-blue" href="checkout.html">Try the checkout demo {{ic:arrow:18}}</a>
-<a class="btn btn-ghost" href="business.html">I'm a business</a>
-</div>
-<div class="trust fade" style="margin-top:40px;animation-delay:.85s">{{ic:shield:20}}<span>Bank-grade encryption · Designed to operate under Bank Al-Maghrib regulation</span></div>
-</div>
+<section class="hero" id="top"><div class="hero-w">
+<h1 class="hero-h"><span class="ln"><span>Buy it whole.</span></span> <span class="ln"><span>Pay it in parts.</span></span></h1>
+<div class="hero-row"><p class="lead">Split any purchase into 3, 4 or 6 payments with 0% interest. A quarter today, the rest every two weeks, and no hidden fees.</p>
+<div class="btns"><a class="btn btn-tang" href="checkout.html">Try the checkout demo {{ar}}</a><a class="btn btn-soft" href="business.html">{{roll:I'm a business}}</a></div></div>
 
-<div class="hero-vis">
-<svg class="orbit" width="540" height="540" viewBox="0 0 520 520" aria-hidden="true"><defs><path id="circ" d="M260,260 m-230,0 a230,230 0 1,1 460,0 a230,230 0 1,1 -460,0"/></defs><text style="font:600 15px 'Mono',monospace;letter-spacing:6px" fill="#1C1511" opacity=".32"><textPath href="#circ">PAY IN 4 · ZERO INTEREST · ZERO FEES · PAY IN 4 · ZERO INTEREST · ZERO FEES · </textPath></text></svg>
-<div class="pcard float">
-<div style="display:flex;justify-content:space-between;align-items:center">
-<div style="display:flex;align-items:center;gap:12px"><div style="width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:var(--mint)">{{ic:bag:22}}</div>
-<div><div style="font-weight:600;font-size:15px">Atlas Kicks</div><div style="font-size:13px;color:var(--muted-d)">Order #48213</div></div></div>
-<span class="tag tag-d" style="color:var(--mint)">Pay in 4</span></div>
-<div style="display:flex;align-items:center;gap:22px;margin-top:28px">
-<svg width="110" height="110" viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="48" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="10"/><circle class="ringc" cx="55" cy="55" r="48" fill="none" stroke="#FF7A33" stroke-width="10" stroke-linecap="round" transform="rotate(-90 55 55)"/><text x="55" y="61" text-anchor="middle" fill="#fff" style="font:600 18px 'Mono',monospace">1/4</text></svg>
-<div><div style="font-size:13px;color:var(--muted-d)">Order total</div><div class="mono" style="font-size:30px;font-weight:600;margin-top:4px">2,400<span style="font-size:16px;color:var(--muted-d)"> MAD</span></div><div style="font-size:13px;color:var(--mint);margin-top:4px">0 MAD interest</div></div></div>
-<div style="display:flex;flex-direction:column;gap:8px;margin-top:26px">
-<div class="slice s1 on"><span>Today</span><span class="mono">600.00</span></div>
-<div class="slice s2"><span>In 2 weeks</span><span class="mono">600.00</span></div>
-<div class="slice s3"><span>In 4 weeks</span><span class="mono">600.00</span></div>
-<div class="slice s4"><span>In 6 weeks</span><span class="mono">600.00</span></div>
-</div></div>
-<div class="badge-f float2 hide-sm" style="right:-4px;top:54px"><span class="ic" style="color:var(--mint-d)">{{ic:check:16}}</span>Approved in seconds</div>
-<div class="badge-n float hide-sm" style="left:-16px;bottom:-6px"><div style="font-size:12px;font-weight:600;opacity:.85">Next payment</div><div class="mono" style="font-size:18px;font-weight:600;margin-top:2px">600.00 MAD</div></div>
+<div class="split" id="split" role="group" aria-label="Example purchases, each split into four payments">
+{{include:hero-slices}}
+<div class="split-tag"><span class="js-prt">{{parts:4:4:38}}</span><span aria-live="off"><span id="stName">Runner One sneakers</span><small id="stShop">Atlas Kicks · 2,400 MAD</small></span></div>
+<div class="split-nav"><button type="button" class="on" aria-label="Sneakers, 2,400 MAD" data-go="0"><i></i></button><button type="button" aria-label="Sofa, 6,800 MAD" data-go="1"><i></i></button><button type="button" aria-label="Heels, 1,600 MAD" data-go="2"><i></i></button><button type="button" aria-label="Bicycle, 4,800 MAD" data-go="3"><i></i></button><button type="button" class="pp" id="stPause" aria-label="Pause the slideshow" aria-pressed="false">{{ic:pause:18}}</button></div>
 </div>
-</div>
-</section>
-
-<!-- MARQUEE -->
-<section aria-label="Partner stores (sample)" class="band"><div class="marquee">
-<div class="mq-i"><span>Atlas Kicks</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Maison Rif</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Medina Home</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Volta Tech</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Sahara Beauty</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Kasbah Optics</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
-<div class="mq-i"><span>Atlas Kicks</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Maison Rif</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Medina Home</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Volta Tech</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Sahara Beauty</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><span>Kasbah Optics</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF7A33" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
 </div></section>
 
-<!-- HOW -->
-<section class="sec wrap" id="how">
-<div class="rv" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
-<h2 class="disp h2" style="max-width:760px">Three taps.<br>Zero stress.</h2>
-<p class="lead" style="max-width:380px">Choose SPLITi at checkout, get an instant decision, and spread the cost. That's the whole thing.</p>
-</div>
-<div class="grid gfit" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr));margin-top:64px">
-<div class="rv card card-h" style="min-height:400px;display:flex;flex-direction:column;justify-content:space-between;--d:.0s">
-<div class="mono muted" style="font-size:14px">01 — SHOP</div>
-<div style="height:120px;display:flex;align-items:center"><div style="display:flex;align-items:center;gap:10px;padding:14px 20px;background:var(--ink);border-radius:14px;color:#fff;font-weight:600;font-size:15px">Pay with <span class="disp" style="font-weight:800;font-size:18px">SPLIT<span style="color:var(--mint)">i</span></span></div></div>
-<div><h3 class="disp h3">Pick SPLITi at checkout</h3><p class="muted" style="margin-top:12px">Online or in-store at any partner. No card details to type.</p></div>
-</div>
-<div class="rv card card-blue card-h" style="min-height:400px;display:flex;flex-direction:column;justify-content:space-between;--d:.12s">
-<div class="mono" style="font-size:14px;opacity:.85">02 — DECIDE</div>
-<div style="height:120px;display:flex;align-items:center;gap:8px">
-<span class="mono" style="width:48px;height:60px;border-radius:12px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:600">4</span><span class="mono" style="width:48px;height:60px;border-radius:12px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:600">8</span><span class="mono" style="width:48px;height:60px;border-radius:12px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:600">2</span><span class="mono" style="width:48px;height:60px;border-radius:12px;background:var(--mint);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:600">1</span></div>
-<div><h3 class="disp h3">Approved in seconds</h3><p style="margin-top:12px;opacity:.9">Verify with your phone number. A soft check that won't touch your credit score.</p></div>
-</div>
-<div class="rv card card-ink card-h" style="min-height:400px;display:flex;flex-direction:column;justify-content:space-between;--d:.24s">
-<div class="mono" style="font-size:14px;color:var(--muted-d)">03 — SPLIT</div>
-<div style="height:120px;display:flex;align-items:center;gap:8px"><span style="flex:1;height:14px;border-radius:8px;background:var(--mint)"></span><span style="flex:1;height:14px;border-radius:8px;background:rgba(255,255,255,.18)"></span><span style="flex:1;height:14px;border-radius:8px;background:rgba(255,255,255,.18)"></span><span style="flex:1;height:14px;border-radius:8px;background:rgba(255,255,255,.18)"></span></div>
-<div><h3 class="disp h3">Pay a quarter today</h3><p style="margin-top:12px;color:var(--muted-d)">The rest follows every two weeks, automatically. We remind you before each one.</p></div>
-</div>
-</div>
-<div class="rv" style="margin-top:32px"><a class="btn btn-ghost" href="how-it-works.html">See the full walkthrough {{ic:arrow:18}}</a></div>
-</section>
+<section class="mq" aria-label="Partner stores in the demo catalogue"><div class="mq-t"><div class="mq-g">{{include:wordmarks}}</div><div class="mq-g" aria-hidden="true">{{include:wordmarks}}</div></div></section>
 
-<!-- CALCULATOR -->
-<section class="panel-wrap" id="plans"><div class="panel dark on-dark" style="padding:clamp(40px,6vw,96px) 0">
-<div class="wrap" id="calc" style="display:flex;flex-wrap:wrap;gap:clamp(40px,6vw,96px);align-items:flex-start">
+<section class="how" id="how"><div class="how-stage"><div class="wrap how-g">
+<div class="how-l">
+<div class="how-top"><h2 class="h2" data-split>Three taps. <br>Zero stress.</h2></div>
+<ol class="how-list"><li class="how-bar" aria-hidden="true"><i></i></li>
+<li class="on"><h3>Pick SPLITi at checkout</h3><div class="more"><div><p>Online or in-store at any partner. No card details to type.</p></div></div></li>
+<li><h3>Approved in seconds</h3><div class="more"><div><p>Verify with your phone number. A soft check that won't touch your credit score.</p></div></div></li>
+<li><h3>Pay a quarter today</h3><div class="more"><div><p>The rest follows every two weeks, automatically. We remind you before each one. <a class="link" href="how-it-works.html">See the full walkthrough</a></p></div></div></li></ol>
+</div>
+<div class="how-v" data-s="0" aria-hidden="true">
+{{include:how-phone}}
+<div class="chip how-c l" data-k="0"><span class="tick">{{ic:check}}</span><span><b>No card details</b><small>just your phone number</small></span></div>
+<div class="chip how-c r" data-k="1"><span class="tick">{{ic:check}}</span><span><b>Approved</b><small>soft check only</small></span></div>
+<div class="chip how-c r2" data-k="2">{{parts:4:1:40}}<span><b>Next: 600 MAD</b><small>in 2 weeks</small></span></div>
+</div>
+</div></div></section>
+
+<section class="panel calc on-dark" id="calc">
 {{include:calc}}
-</div></div></section>
-
-<!-- BENTO -->
-<section class="sec wrap">
-<h2 class="disp h2 rv" style="max-width:900px">Built for people who read the fine print.</h2>
-<div class="bento" style="margin-top:64px">
-<div class="rv card card-h b-a" style="min-height:360px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between">
-<div style="flex:1 1 260px;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
-<div class="eyebrow">Spending limit</div>
-<div><h3 class="disp h3" style="font-size:clamp(28px,3vw,38px)">A limit that grows with you</h3><p class="muted" style="margin-top:14px">Pay on time and your available limit rises. You always see it before you shop.</p></div></div>
-<div style="flex:1 1 220px;display:flex;align-items:flex-end;gap:10px;height:240px" aria-hidden="true">
-<div style="flex:1;height:30%;background:var(--blue-l);border-radius:12px"></div><div style="flex:1;height:45%;background:#F8C9AF;border-radius:12px"></div><div style="flex:1;height:62%;background:var(--blue-m);border-radius:12px"></div><div style="flex:1;height:78%;background:var(--blue);border-radius:12px"></div><div style="flex:1;height:100%;background:var(--mint);border-radius:12px"></div></div>
-</div>
-<div class="rv card card-blue card-h b-b" style="min-height:360px;display:flex;flex-direction:column;justify-content:space-between;--d:.1s">
-<div class="ico ico-w" style="width:60px;height:60px">{{ic:zero:30}}</div>
-<div><h3 class="disp h3">0% interest</h3><p style="margin-top:14px;opacity:.9">Never. Not hidden, not later, not in a footnote.</p></div></div>
-<div class="rv card card-ink card-h b-c" style="min-height:320px;display:flex;flex-direction:column;justify-content:space-between">
-<div class="ico ico-w" style="color:var(--mint)">{{ic:bell:26}}</div>
-<div><h3 class="disp h3" style="font-size:30px">Smart reminders</h3><p style="margin-top:12px;color:var(--muted-d)">A nudge 3 days and 1 day before every payment.</p></div></div>
-<div class="rv card card-h b-d" style="min-height:320px;display:flex;flex-direction:column;justify-content:space-between;--d:.1s">
-<div class="ico">{{ic:shield:26}}</div>
-<div><h3 class="disp h3" style="font-size:30px">Buyer protection</h3><p class="muted" style="margin-top:12px">Item never arrived? We pause your payments while we sort it out.</p></div></div>
-<div class="rv card card-mint card-h b-e" style="min-height:320px;display:flex;flex-direction:column;justify-content:space-between;--d:.2s">
-<div class="ico ico-mint" style="background:#fff">{{ic:card:26}}</div>
-<div><h3 class="disp h3" style="font-size:30px">Pay early, anytime</h3><p class="muted" style="margin-top:12px">Clear a plan in one tap. No penalty for paying sooner.</p></div></div>
-</div>
 </section>
 
-<!-- CATEGORIES -->
-<section class="wrap" style="padding-bottom:clamp(72px,10vw,136px)">
-<div class="rv" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
-<h2 class="disp h2" style="max-width:760px">Shop anything.<br>Split everything.</h2>
-<a class="btn btn-ink" href="shop.html">Browse all stores {{ic:arrow:18}}</a></div>
-<div class="grid g3" style="margin-top:56px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
-<a class="rv store" href="shop.html" style="background:var(--blue);color:#fff;text-decoration:none"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Fashion</span><span class="nm">Clothes &amp; sneakers</span></a>
-<a class="rv store" href="shop.html" style="background:var(--ink);color:#fff;text-decoration:none;--d:.08s"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Electronics</span><span class="nm">Phones &amp; laptops</span></a>
-<a class="rv store" href="shop.html" style="background:var(--mint);color:var(--ink);text-decoration:none;--d:.16s"><span class="go" style="background:rgba(28,21,17,.12)">{{ic:arrow:18}}</span><span class="tag" style="align-self:flex-start;background:rgba(28,21,17,.1);color:var(--ink)">Home</span><span class="nm">Furniture &amp; decor</span></a>
-<a class="rv store" href="shop.html" style="background:#C94A0A;color:#fff;text-decoration:none;--d:.24s"><span class="go">{{ic:arrow:18}}</span><span class="tag tag-d" style="align-self:flex-start">Beauty</span><span class="nm">Skincare &amp; fragrance</span></a>
-</div>
-</section>
-
-<!-- APP -->
-<section class="panel-wrap" id="app"><div class="panel-blue">
-<div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:clamp(48px,7vw,96px)">
-<div style="flex:1 1 420px;min-width:0;padding-bottom:clamp(48px,7vw,96px)">
-<div class="eyebrow" style="color:#fff;opacity:.85">The SPLITi app</div>
-<h2 class="disp h2" style="margin-top:20px;font-size:clamp(46px,6vw,100px);line-height:.92">Every plan.<br>One pocket.</h2>
-<p style="margin-top:26px;max-width:440px;font-size:18px;line-height:1.6;opacity:.9">Track what's due, pay early, manage returns and discover deals from partner stores — all in one place.</p>
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:38px">
-<a class="btn btn-ink" href="app.html" style="min-height:60px">{{ic:apple:22}}App Store</a>
-<a class="btn btn-ink" href="app.html" style="min-height:60px">{{ic:play:20}}Google Play</a></div>
-<p style="margin-top:18px;font-size:14px;opacity:.8">Tap the tabs on the phone — it's interactive.</p>
-</div>
-<div style="flex:1 1 380px;min-width:0;display:flex;justify-content:center;align-self:flex-end"><div style="height:560px;overflow:hidden;width:340px;max-width:100%">{{include:phone}}</div></div>
-</div></div></section>
-
-<!-- BUSINESS -->
-<section class="sec wrap" id="merchants">
-<div style="display:flex;flex-wrap:wrap;gap:64px;align-items:flex-start">
-<div class="rv" style="flex:1 1 440px;min-width:0">
-<div class="eyebrow">For business</div>
-<h2 class="disp h2" style="margin-top:20px">Bigger baskets.<br>Paid upfront.</h2>
-<p class="lead" style="margin-top:26px;max-width:480px">Offer SPLITi and get paid the full amount within days. We carry the credit risk, your customers get flexibility, and you get more checkouts.</p>
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:38px"><a class="btn btn-blue" href="business.html">Become a partner</a><a class="btn btn-ghost" href="business.html#developers">Developer docs</a></div></div>
-<div style="flex:1 1 440px;min-width:0">
-<div class="grid g2" style="gap:28px 20px">
-<div class="rv stat"><div class="n"><span class="count" data-to="32" data-prefix="+" data-suffix="%">+32%</span></div><div class="l">higher average order value</div></div>
-<div class="rv stat" style="--d:.08s"><div class="n"><span class="count" data-to="24" data-prefix="+" data-suffix="%">+24%</span></div><div class="l">checkout conversion uplift</div></div>
-<div class="rv stat blue" style="--d:.16s"><div class="n">T+2</div><div class="l">days to settlement</div></div>
-<div class="rv stat mint" style="--d:.24s"><div class="n">0</div><div class="l">MAD of credit or fraud risk for you</div></div>
-</div>
-<p class="fn">Target performance based on published BNPL industry benchmarks; to be validated during the Tangier pilot.</p>
-</div></div>
-</section>
-
-<!-- TRUST STRIP -->
-<section class="wrap" style="padding-bottom:clamp(48px,6vw,88px)"><div class="card rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px">
-<div style="display:flex;gap:16px"><div class="ico ico-mint">{{ic:lock:24}}</div><div><div style="font-weight:700">Bank-grade encryption</div><p class="muted" style="font-size:14.5px;margin-top:4px">Your data and card details are encrypted end to end.</p></div></div>
-<div style="display:flex;gap:16px"><div class="ico ico-mint">{{ic:eye:24}}</div><div><div style="font-weight:700">Soft credit check</div><p class="muted" style="font-size:14.5px;margin-top:4px">Applying never affects your credit score.</p></div></div>
-<div style="display:flex;gap:16px"><div class="ico ico-mint">{{ic:heart:24}}</div><div><div style="font-weight:700">Responsible by design</div><p class="muted" style="font-size:14.5px;margin-top:4px">Small starting limits and clear reminders. <a href="security.html#responsible" style="color:var(--blue);font-weight:600">Learn more</a></p></div></div>
+<section class="panel deck" id="split"><div class="deck-s">
+<div class="deck-t"><h2><span class="ln"><span>One price.</span></span> <span class="ln"><span>Four easy ones.</span></span></h2>
+<p class="lead">2,400 MAD becomes four payments of 600 MAD, two weeks apart.</p></div>
+<div class="deck-c"><div class="pc pc-all" aria-hidden="true"><div class="pc-t"><span>Runner One sneakers</span></div><img src="assets/img/h-sneaker.webp" alt="" loading="lazy"><b>2,400<small>MAD</small></b></div>
+<ol><li class="pc" style="--c:var(--tang)"><div class="pc-t"><span>Today</span><small>1/4</small></div><b>600<small>MAD</small></b><span class="pc-b" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span></li>
+<li class="pc" style="--c:var(--sky)"><div class="pc-t"><span>2 weeks</span><small>2/4</small></div><b>600<small>MAD</small></b><span class="pc-b" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+<li class="pc" style="--c:var(--saff)"><div class="pc-t"><span>4 weeks</span><small>3/4</small></div><b>600<small>MAD</small></b><span class="pc-b" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+<li class="pc pc-d" style="--c:var(--ink)"><div class="pc-t"><span>6 weeks</span><small>4/4</small></div><b>600<small>MAD</small></b><span class="pc-b" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li></ol></div>
 </div></section>
 
-<!-- FAQ -->
-<section id="faq" class="wrap" style="padding-bottom:clamp(88px,11vw,150px);display:flex;flex-wrap:wrap;gap:64px">
-<h2 class="disp h2 rv" style="flex:1 1 320px;font-size:clamp(40px,4.8vw,76px)">Questions,<br>answered.</h2>
-<div style="flex:2 1 520px;min-width:0">
-<div class="faq">
-<div class="faq-i open"><button class="faq-b" aria-expanded="true">Does SPLITi charge interest?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>No. Every SPLITi plan is 0% interest. If you pay on time, you pay exactly the price you saw at checkout.</p></div></div></div>
-<div class="faq-i"><button class="faq-b" aria-expanded="false">Will it affect my credit score?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>Applying runs a soft check that does not affect your score. We only report according to the rules of the regulated credit bureaus we work with.</p></div></div></div>
-<div class="faq-i"><button class="faq-b" aria-expanded="false">What happens if I miss a payment?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>We remind you before every due date. If a payment fails, we retry and pause new purchases until you are back on track. A small, capped late fee may apply — always shown upfront.</p></div></div></div>
-<div class="faq-i"><button class="faq-b" aria-expanded="false">Can I return something I bought with SPLITi?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>Yes. Once the store processes your return, we refund what you have paid and cancel the remaining payments.</p></div></div></div>
-<div class="faq-i"><button class="faq-b" aria-expanded="false">Who can use SPLITi?<span class="pm">{{ic:plus:18}}</span></button><div class="faq-a"><div><p>Residents aged 18+ with a valid national ID (CIN), a Moroccan phone number and a debit or credit card.</p></div></div></div>
-</div>
-<a class="btn btn-ghost" href="help.html" style="margin-top:28px">Visit the help center {{ic:arrow:18}}</a>
-</div>
+<section class="whl" id="stores"><div class="whl-s">
+<div class="whl-r" id="wheel">{{include:wheel}}</div>
+<div class="whl-t"><h2 class="h2" data-split>Shop anything. <br>Split everything.</h2><a class="btn btn-ink" href="shop.html">Browse all stores {{ar}}</a></div>
+</div></section>
+
+<section class="wrap" style="padding-top:clamp(84px,10vw,150px)">
+<h2 class="h2" data-split style="max-width:9.500em">Built for people who read the fine print.</h2>
+<div class="bento">
+<article class="bx b1" data-r><div class="stairs" aria-hidden="true"><i style="--h:30%"><span class="tick">{{ic:check}}</span></i><i style="--h:44%"><span class="tick">{{ic:check}}</span></i><i style="--h:60%"><span class="tick">{{ic:check}}</span></i><i style="--h:79%"><span class="tick">{{ic:check}}</span></i><i style="--h:100%"></i></div>
+<h3 class="h3">A limit that grows with you</h3><p>Pay on time and your available limit rises. You always see it before you shop.</p></article>
+<article class="bx b2" data-r><div class="bx-v" aria-hidden="true"><span class="zero-w">{{parts:4:0:460}}</span></div><h3><span class="zero-n">0%</span><span class="h3">interest, always</span></h3><p>Not hidden, not later, not in a footnote.</p></article>
+<article class="bx b3" data-r><div class="ntf" aria-hidden="true"><div class="chip"><span class="ico-s">{{ic:bell:20}}</span><span><b>Due in 3 days</b><small>Atlas Kicks · 600.00 MAD</small></span></div><div class="chip"><span class="ico-s">{{ic:bell:20}}</span><span><b>Due tomorrow</b><small>Atlas Kicks · 600.00 MAD</small></span></div><div class="chip"><span class="tick">{{ic:check}}</span><span><b>Paid on time</b><small>2 of 4 payments done</small></span></div></div>
+<h3 class="h3">Smart reminders</h3><p>A nudge 3 days and 1 day before every payment.</p></article>
+<article class="bx b4 on-dark" data-r><div class="prot" aria-hidden="true"><div class="prot-r"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></i><i>{{ic:pause:20}}</i><i>{{ic:pause:20}}</i><i>{{ic:pause:20}}</i></div><span class="tag tag-sky">Payments paused</span></div>
+<h3 class="h3">Buyer protection</h3><p>Item never arrived? We pause your payments while we sort it out.</p></article>
+<article class="bx b5" data-r><div class="early" aria-hidden="true"><span class="js-fill">{{parts:4:1:176}}</span></div><h3 class="h3">Pay early, anytime</h3><p>Clear a plan in one tap. No penalty for paying sooner.</p></article>
+</div></section>
+
+<section class="panel app" id="app"><div class="app-bg" aria-hidden="true">{{parts:4:0:900}}</div><div class="app-g">
+<div class="app-t"><h2 class="h2" data-split>Every plan. <br>One pocket.</h2>
+<p data-r>Track what's due, pay early, manage returns and discover deals from partner stores, all in one place.</p>
+<div class="btns" data-r><a class="btn btn-ink" href="app.html">{{ic:apple:20}}App Store</a><a class="btn btn-ink" href="app.html">{{ic:play:18}}Google Play</a></div>
+<p class="hint" data-r>Go on, tap the phone. It works.</p></div>
+{{include:phone}}
+<div class="app-r"><div class="chip" data-r>{{parts:4:2:44}}<span><b>Halfway there</b><small>Medina Home, 2 of 4 paid</small></span></div>
+<div class="chip" data-r><span class="ico-s">{{ic:globe:20}}</span><span><b class="lang" aria-label="Pay in 4"><span class="lang-r" aria-hidden="true"><span>Pay in 4</span><span lang="ar">قسّمها على 4</span><span lang="fr">Payez en 4 fois</span><span>Pay in 4</span></span></b><small>three languages planned</small></span></div>
+<div class="chip" data-r><span class="ico-s">{{ic:refresh:20}}</span><span><b>Easy returns</b><small>your plan updates itself</small></span></div></div>
+</div></section>
+
+<section class="panel biz on-dark" id="merchants">
+<div class="biz-g"><div><h2 class="h2" data-split>Bigger baskets. <br>Paid upfront.</h2>
+<p class="lead" data-r>Offer SPLITi and get paid the full amount within days. We carry the credit risk, your customers get flexibility, and you get more checkouts.</p>
+<div class="btns" data-r><a class="btn btn-tang" href="business.html">Become a partner {{ar}}</a><a class="btn btn-line" href="business.html#developers">{{roll:Developer docs}}</a></div></div>
+<div class="biz-p"><div class="pic" data-slices style="--slc:var(--ink)"><img src="assets/img/pos.webp" width="1700" height="1133" loading="lazy" alt="A customer in a rust-coloured sweater pays by card at a shop counter"></div>
+<div class="chip c1" data-r><span class="tick">{{ic:check}}</span><span><b class="num">2,400.00 MAD</b><small>settled in full, T+2</small></span></div>
+<div class="chip c2" data-r>{{parts:4:1:44}}<span><b>Pay in 4</b><small>the customer's side</small></span></div></div></div>
+<div class="stats"><div class="stat"><div class="n"><span class="count" data-to="32" data-prefix="+" data-suffix="%">+32%</span></div><div class="l">higher average order value</div></div>
+<div class="stat"><div class="n"><span class="count" data-to="24" data-prefix="+" data-suffix="%">+24%</span></div><div class="l">checkout conversion uplift</div></div>
+<div class="stat"><div class="n">T+2</div><div class="l">days to settlement</div></div>
+<div class="stat"><div class="n">0 <small>MAD</small></div><div class="l">of credit or fraud risk for you</div></div></div>
+<p class="note">Target performance based on published BNPL industry benchmarks; to be validated during the Tangier pilot.</p>
 </section>
+
+<section class="wrap sec faq-sec" id="faq">
+<div class="faq-g"><div class="faq-s"><h2 class="h2" data-split>Questions, <br>answered.</h2><a class="btn btn-soft" href="help.html" data-r>Visit the help center {{ar}}</a></div>
+<div class="faq">
+<div class="faq-i open"><h3><button class="faq-b" type="button" aria-expanded="true">Does SPLITi charge interest?<span class="pm">{{ic:plus:20}}</span></button></h3><div class="faq-a"><div><p>No. Every SPLITi plan is 0% interest. If you pay on time, you pay exactly the price you saw at checkout.</p></div></div></div>
+<div class="faq-i"><h3><button class="faq-b" type="button" aria-expanded="false">Will it affect my credit score?<span class="pm">{{ic:plus:20}}</span></button></h3><div class="faq-a"><div><p>Applying runs a soft check that does not affect your score. We only report according to the rules of the regulated credit bureaus we work with.</p></div></div></div>
+<div class="faq-i"><h3><button class="faq-b" type="button" aria-expanded="false">What happens if I miss a payment?<span class="pm">{{ic:plus:20}}</span></button></h3><div class="faq-a"><div><p>We remind you before every due date. If a payment fails, we retry and pause new purchases until you are back on track. A small, capped late fee may apply, and it is always shown upfront.</p></div></div></div>
+<div class="faq-i"><h3><button class="faq-b" type="button" aria-expanded="false">Can I return something I bought with SPLITi?<span class="pm">{{ic:plus:20}}</span></button></h3><div class="faq-a"><div><p>Yes. Once the store processes your return, we refund what you have paid and cancel the remaining payments.</p></div></div></div>
+<div class="faq-i"><h3><button class="faq-b" type="button" aria-expanded="false">Who can use SPLITi?<span class="pm">{{ic:plus:20}}</span></button></h3><div class="faq-a"><div><p>Residents aged 18+ with a valid national ID (CIN), a Moroccan phone number and a debit or credit card.</p></div></div></div>
+</div></div>
+<div class="trust"><div data-r><span class="ico">{{ic:lock:26}}</span><div><h3>Bank-grade encryption</h3><p>Your data and card details are encrypted end to end.</p></div></div>
+<div data-r><span class="ico">{{ic:eye:26}}</span><div><h3>Soft credit check</h3><p>Applying never affects your credit score.</p></div></div>
+<div data-r><span class="ico">{{ic:heart:26}}</span><div><h3>Responsible by design</h3><p>Small starting limits and clear reminders. <a class="link" href="security.html#responsible">Learn more</a></p></div></div></div>
+</section>
+
+{{include:closing}}

@@ -1,0 +1,1363 @@
+# The French texts of the SPLITi website
+#
+# The pages are written in English, in src/pages and src/partials. This file gives the French for each text:
+#
+#     Buy it whole.                  the English text, exactly as it is in the page
+#     > Achetez en une fois.         the French text
+#
+# To change the French, edit the line that starts with > and run:  python3 build.py
+#
+# - Type normally. The build adds the French spacing (2 400, 4 fois, "?") and the curved apostrophes.
+# - Prices say MAD here and show as DH on the pages. To show MAD instead, change "currency" at the top of build.py.
+# - Figures alone, such as 2,400.00 MAD or 25%, are converted for you and are not in this file.
+# - Lines starting with = are names that stay the same.
+# - {n}, {amount} and the like are filled in by the site. Keep them, and keep any <br> or tag you see.
+# - If you change an English text in a page, change it here too. The build tells you if one is missing.
+
+
+# ====================================================================================================
+#  Header, menu and footer
+# ====================================================================================================
+
+Skip to content
+> Aller au contenu
+SPLITi home
+> SPLITi, accueil
+Main
+> Principale
+How it works
+> Comment ça marche
+Shop
+> Boutiques
+For business
+> Marchands
+App
+> L'app
+Help
+> Aide
+About
+> À propos
+Try the demo
+> Essayer la démo
+Get the app
+> Obtenir l'app
+Open menu
+> Ouvrir le menu
+Close menu
+> Fermer le menu
+Menu
+> Menu
+Try the checkout demo
+> Essayer la démo
+Tangier, Morocco ·
+> Tanger, Maroc ·
+
+Ready when you are.
+> On n'attend que vous.
+Join the early-access list for the Tangier launch.
+> Inscrivez-vous pour découvrir SPLITi dès son lancement à Tanger.
+Email address
+> Adresse e-mail
+you@email.com
+> vous@email.com
+Join the waitlist
+> M'inscrire
+Footer
+> Pied de page
+Shoppers
+> Clients
+Business
+> Marchands
+Trust
+> Confiance
+Company
+> Entreprise
+The app
+> L'app
+Checkout demo
+> Démo de paiement
+Partner with us
+> Devenir partenaire
+Pricing
+> Tarifs
+Developers
+> Développeurs
+Security
+> Sécurité
+Responsible use
+> Usage responsable
+Help center
+> Centre d'aide
+Roadmap
+> Feuille de route
+Terms & privacy
+> Conditions et vie privée
+© 2026 SPLITi · Tangier, Morocco ·
+> © 2026 SPLITi · Tanger, Maroc ·
+Concept prototype · Designed to operate under Bank Al-Maghrib regulation ·
+> Prototype de concept · Conçu pour fonctionner dans le cadre réglementaire de Bank Al-Maghrib ·
+
+
+# ====================================================================================================
+#  Words used on several pages
+# ====================================================================================================
+
+Today
+> Aujourd'hui
+In
+> Dans
+2 weeks
+> 2 semaines
+4 weeks
+> 4 semaines
+6 weeks
+> 6 semaines
+In 2 weeks
+> Dans 2 semaines
+In 4 weeks
+> Dans 4 semaines
+In 6 weeks
+> Dans 6 semaines
+in 2 weeks
+> dans 2 semaines
+Pay in 3
+> En 3 fois
+Pay in 4
+> En 4 fois
+Pay in 6
+> En 6 fois
+every 2 weeks
+> toutes les 2 semaines
+Every 2 weeks
+> Toutes les 2 semaines
+monthly
+> chaque mois
+Monthly
+> Chaque mois
+Total
+> Total
+Pay with SPLITi
+> Payer avec SPLITi
+Continue with SPLITi
+> Continuer avec SPLITi
+Debit or credit card
+> Carte bancaire
+Card
+> Carte bancaire
+Cash on delivery
+> Paiement à la livraison
+Approved
+> Accepté
+You're approved
+> C'est accepté
+Enter the code
+> Saisissez le code
+Choose your plan
+> Choisissez votre rythme
+Choose a plan
+> Choisissez votre rythme
+Become a partner
+> Devenir partenaire
+Developer docs
+> Docs développeurs
+Get early access
+> Accès anticipé
+Buyer protection
+> Achats protégés
+Smart reminders
+> Des rappels à temps
+Easy returns
+> Retours faciles
+Pay early
+> Payez plus tôt
+Due in 3 days
+> Échéance dans 3 jours
+Due tomorrow
+> Échéance demain
+Paid on time
+> Payé à l'heure
+Atlas Kicks · 600.00 MAD
+> Atlas Kicks · 600,00 MAD
+Medina Home · 275.50 MAD
+> Medina Home · 275,50 MAD
+Applying never affects your credit score.
+> Votre demande n'affecte jamais votre score de crédit.
+
+Fashion
+> Mode
+Electronics
+> High-tech
+Home
+> Maison
+Beauty
+> Beauté
+Sport
+> Sport
+Eyewear
+> Lunettes
+
+
+# ====================================================================================================
+#  Home page
+# ====================================================================================================
+
+SPLITi · Buy now, pay later for Morocco
+> SPLITi · Le paiement en plusieurs fois au Maroc
+Split any purchase into 3, 4 or 6 payments with 0% interest. Approved in seconds, no hidden fees. Born in Tangier.
+> Réglez vos achats en 3, 4 ou 6 fois, sans intérêts. Réponse en quelques secondes, aucun frais caché. Né à Tanger.
+
+Buy it whole.
+> Achetez en une fois.
+Pay it in parts.
+> Payez en quatre.
+Split any purchase into 3, 4 or 6 payments with 0% interest. A quarter today, the rest every two weeks, and no hidden fees.
+> Réglez vos achats en 3, 4 ou 6 fois, sans intérêts. Un quart aujourd'hui, le reste toutes les deux semaines, et aucun frais caché.
+I'm a business
+> J'ai une boutique
+Example purchases, each split into four payments
+> Exemples d'achats, chacun partagé en quatre paiements
+Runner One sneakers
+> Baskets Runner One
+Three-seat leather sofa
+> Canapé trois places en cuir
+Floral satin heels
+> Escarpins en satin fleuri
+Fixed-gear bicycle
+> Vélo à pignon fixe
+Atlas Kicks · 2,400 MAD
+> Atlas Kicks · 2 400 MAD
+{amount} MAD
+> {amount} MAD
+Sneakers, 2,400 MAD
+> Baskets, 2 400 MAD
+Sofa, 6,800 MAD
+> Canapé, 6 800 MAD
+Heels, 1,600 MAD
+> Escarpins, 1 600 MAD
+Bicycle, 4,800 MAD
+> Vélo, 4 800 MAD
+Pause the slideshow
+> Mettre le diaporama en pause
+Play the slideshow
+> Relancer le diaporama
+Partner stores in the demo catalogue
+> Boutiques partenaires du catalogue de démonstration
+
+Three taps.
+> Trois gestes.
+Zero stress.
+> Zéro stress.
+Pick SPLITi at checkout
+> Choisissez SPLITi au paiement
+Online or in-store at any partner. No card details to type.
+> En ligne ou en magasin, chez tous nos partenaires. Aucune carte à saisir.
+Approved in seconds
+> Réponse immédiate
+Verify with your phone number. A soft check that won't touch your credit score.
+> Un code sur votre téléphone, une simple vérification, et votre score de crédit ne bouge pas.
+Pay a quarter today
+> Payez un quart aujourd'hui
+The rest follows every two weeks, automatically. We remind you before each one.
+> Le reste suit toutes les deux semaines, automatiquement. Nous vous prévenons avant chaque échéance.
+See the full walkthrough
+> Voir toutes les étapes
+
+# the small phone that shows the three steps
+Checkout
+> Paiement
+Atlas Kicks · EU 42
+> Atlas Kicks · pointure 42
+How would you like to pay?
+> Comment voulez-vous payer ?
+4 payments of 600.00
+> 4 paiements de 600,00
+Sent to +212 6 •• •• •• 42
+> Envoyé au +212 6 •• •• •• 42
+It took a few seconds
+> En quelques secondes
+A soft check. Your credit score stays exactly where it is.
+> Une simple vérification. Votre score de crédit ne bouge pas.
+You're all set
+> C'est tout bon
+Done
+> Terminer
+No card details
+> Aucune carte à saisir
+just your phone number
+> juste votre numéro
+soft check only
+> simple vérification
+Next: 600 MAD
+> Ensuite : 600 MAD
+
+# the calculator
+See exactly
+> Voyez exactement
+what you pay.
+> ce que vous payez.
+Slide to your basket size and pick a plan. What you see is what you pay: no interest, no fees when you pay on time.
+> Faites glisser jusqu'au montant de votre panier, puis choisissez votre rythme. Ce que vous voyez est ce que vous payez : ni intérêts, ni frais si vous êtes à l'heure.
+Purchase amount in MAD
+> Montant de l'achat en dirhams
+Pay in 3 · monthly
+> En 3 fois · chaque mois
+Pay in 4 · every 2 weeks
+> En 4 fois · toutes les 2 semaines
+Pay in 6 · monthly
+> En 6 fois · chaque mois
+payments of
+> paiements de
+In {n} weeks
+> Dans {n} semaines
+In {n} month
+> Dans {n} mois
+In {n} months
+> Dans {n} mois
+Interest and fees
+> Intérêts et frais
+Try it at checkout
+> Essayer la démo
+
+# the payment cards
+One price.
+> Un prix.
+Four easy ones.
+> Quatre fois plus léger.
+2,400 MAD becomes four payments of 600 MAD, two weeks apart.
+> 2 400 MAD, réglés en quatre paiements de 600 MAD, toutes les deux semaines.
+
+# the wheel of stores
+Shop anything.
+> Toutes vos envies,
+Split everything.
+> en plusieurs fois.
+Browse all stores
+> Toutes les boutiques
+
+# why SPLITi
+Built for people who read the fine print.
+> Fait pour les gens qui lisent les petites lignes.
+A limit that grows with you
+> Un plafond qui grandit avec vous
+Pay on time and your available limit rises. You always see it before you shop.
+> Payez à l'heure et votre plafond augmente. Vous le voyez toujours avant d'acheter.
+interest, always
+> d'intérêts, toujours
+Not hidden, not later, not in a footnote.
+> Ni aujourd'hui, ni plus tard, ni en bas de page.
+2 of 4 payments done
+> 2 paiements sur 4 effectués
+A nudge 3 days and 1 day before every payment.
+> Un petit message 3 jours, puis 1 jour avant chaque paiement.
+Payments paused
+> Paiements en pause
+Item never arrived? We pause your payments while we sort it out.
+> Colis jamais arrivé ? Nous mettons vos paiements en pause, le temps de régler le problème.
+Pay early, anytime
+> Payez plus tôt, quand vous voulez
+Clear a plan in one tap. No penalty for paying sooner.
+> Soldez un achat en un geste, sans aucune pénalité.
+
+# the app
+Every plan.
+> Vos achats,
+One pocket.
+> dans la poche.
+Track what's due, pay early, manage returns and discover deals from partner stores, all in one place.
+> Suivez vos échéances, payez plus tôt, gérez vos retours et découvrez les offres des boutiques partenaires, au même endroit.
+Go on, tap the phone. It works.
+> Allez-y, touchez le téléphone : il marche vraiment.
+Halfway there
+> À mi-chemin
+Medina Home, 2 of 4 paid
+> Medina Home, 2/4 payé
+<span class="lang-r" aria-hidden="true"><span>Pay in 4</span><span lang="ar">قسّمها على 4</span><span lang="fr">Payez en 4 fois</span><span>Pay in 4</span></span>
+> <span class="lang-r" aria-hidden="true"><span>Payez en 4 fois</span><span lang="ar">قسّمها على 4</span><span lang="en">Pay in 4</span><span>Payez en 4 fois</span></span>
+three languages planned
+> trois langues prévues
+your plan updates itself
+> vos échéances s'ajustent
+
+# for stores
+Bigger baskets.
+> Vendez plus.
+Paid upfront.
+> Encaissez vite.
+Offer SPLITi and get paid the full amount within days. We carry the credit risk, your customers get flexibility, and you get more checkouts.
+> Proposez SPLITi et recevez le montant total en quelques jours. Nous prenons le risque de crédit, vos clients paient à leur rythme et vous concluez plus de ventes.
+A customer in a rust-coloured sweater pays by card at a shop counter
+> Une personne en pull couleur rouille paie par carte au comptoir d'une boutique
+settled in full, T+2
+> versés en totalité, J+2
+the customer's side
+> côté client
+higher average order value
+> de panier moyen
+checkout conversion uplift
+> de conversion au paiement
+T+2
+> J+2
+days to settlement
+> délai de versement
+of credit or fraud risk for you
+> de risque de crédit ou de fraude pour vous
+Target performance based on published BNPL industry benchmarks; to be validated during the Tangier pilot.
+> Objectifs fondés sur des références publiées du secteur du paiement fractionné ; à valider pendant le pilote à Tanger.
+
+# questions
+Questions,
+> Vos questions,
+answered.
+> nos réponses.
+Visit the help center
+> Voir le centre d'aide
+Does SPLITi charge interest?
+> SPLITi prend-il des intérêts ?
+No. Every SPLITi plan is 0% interest. If you pay on time, you pay exactly the price you saw at checkout.
+> Non. Tous les paiements SPLITi sont à 0 % d'intérêts. Si vous payez à temps, vous payez exactement le prix affiché au moment de l'achat.
+Will it affect my credit score?
+> Est-ce que cela joue sur mon score de crédit ?
+Applying runs a soft check that does not affect your score. We only report according to the rules of the regulated credit bureaus we work with.
+> Votre demande déclenche une simple vérification, sans effet sur votre score. Nous ne transmettons des informations que selon les règles des bureaux de crédit agréés avec lesquels nous travaillons.
+What happens if I miss a payment?
+> Que se passe-t-il si je rate un paiement ?
+We remind you before every due date. If a payment fails, we retry and pause new purchases until you are back on track. A small, capped late fee may apply, and it is always shown upfront.
+> Nous vous prévenons avant chaque échéance. Si un paiement échoue, nous réessayons et suspendons les nouveaux achats jusqu'à ce que tout soit à jour. De petits frais de retard, plafonnés, peuvent s'appliquer ; ils sont toujours annoncés à l'avance.
+Can I return something I bought with SPLITi?
+> Puis-je retourner un article acheté avec SPLITi ?
+Yes. Once the store processes your return, we refund what you have paid and cancel the remaining payments.
+> Oui. Dès que la boutique a traité votre retour, nous remboursons ce que vous avez payé et annulons les paiements restants.
+Who can use SPLITi?
+> Qui peut utiliser SPLITi ?
+Residents aged 18+ with a valid national ID (CIN), a Moroccan phone number and a debit or credit card.
+> Toute personne de 18 ans ou plus résidant au Maroc, avec une carte d'identité (CIN) valide, un numéro de téléphone marocain et une carte bancaire.
+Bank-grade encryption
+> Chiffrement de niveau bancaire
+Your data and card details are encrypted end to end.
+> Vos données et celles de votre carte sont chiffrées de bout en bout.
+Soft credit check
+> Simple vérification
+Responsible by design
+> Responsable par principe
+Small starting limits and clear reminders.
+> Un petit plafond pour commencer et des rappels clairs.
+Learn more
+> En savoir plus
+
+# the last panel
+Get it today.
+> Achetez aujourd'hui.
+Breathe till payday.
+> Respirez<br>jusqu'à la paie.
+A quarter now, the rest every two weeks. No interest.
+> Un quart maintenant, le reste toutes les deux semaines. Sans intérêts.
+Payment 1 of 4 done
+> Paiement 1 sur 4 réglé
+Atlas Kicks · 600 MAD
+> Atlas Kicks · 600 MAD
+Next, in 2 weeks
+> Prochain, dans 2 semaines
+
+
+# ====================================================================================================
+#  The demo phone (home page and app page)
+# ====================================================================================================
+
+SPLITi app preview, interactive
+> Aperçu interactif de l'app SPLITi
+aria-label="Home"
+> aria-label="Accueil"
+{{ic:home:22}}Home
+> {{ic:home:22}}Accueil
+App sections
+> Rubriques de l'app
+Good morning
+> Votre espace
+Hi, Amine
+> Bonjour, Amine
+Available to spend
+> Disponible
+Used
+> Utilisé
+Limit 12,000
+> Plafond 12 000
+{{ic:bolt:20}}</span>Pay early
+> {{ic:bolt:20}}</span>Anticiper
+Scan and pay
+> Scanner
+Returns
+> Retours
+Demo: point your camera at a partner store's code to pay in-store.
+> Démo : visez le code d'une boutique partenaire avec l'appareil photo pour payer en magasin.
+Demo: start a return and your remaining payments are paused.
+> Démo : lancez un retour et vos paiements restants sont mis en pause.
+Coming up
+> À venir
+See all
+> Tout voir
+Payment 2 of 4 · Fri
+> Vendredi · 2/4
+Payment 3 of 4 · Mon
+> Lundi · 3/4
+Payment 2 of 6 · 12 Jan
+> 12 janvier · 2/6
+Payment {k} of 4 · Fri
+> Vendredi · {k}/4
+Payment {k} of 4 · in {n} weeks
+> Dans {n} semaines · {k}/4
+All 4 payments done
+> Les 4 paiements sont faits
+Plans
+> Paiements
+Your plans
+> Vos paiements
+Total remaining
+> Reste à payer
+Across 3 active plans, next due Friday
+> 3 achats en cours, prochaine échéance vendredi
+Paid
+> Payé
+1 of 4 paid
+> 1/4 payé
+2 of 4 paid
+> 2/4 payé
+1 of 6 paid
+> 1/6 payé
+{n} of 4 paid
+> {n}/4 payé
+Search stores
+> Chercher une boutique
+Profile
+> Profil
+On-time payer · Member since 2026
+> Toujours à l'heure · Membre depuis 2026
+Payment methods
+> Moyens de paiement
+Notifications
+> Notifications
+Language <span>EN · <span lang="ar">العربية</span> · FR</span>
+> Langue <span>FR · <span lang="ar">العربية</span> · EN</span>
+Help and support
+> Aide et assistance
+Demo: Atlas Kicks is fully paid. Your limit is back.
+> Démo : Atlas Kicks est entièrement payé. Vous retrouvez votre plafond.
+Demo reset: back to 1 of 4 paid.
+> Démo remise à zéro : retour à 1/4 payé.
+Demo: paid 600.00 MAD early. No penalty, limit restored instantly.
+> Démo : 600,00 MAD payés en avance. Sans pénalité, et votre plafond remonte aussitôt.
+
+
+# ====================================================================================================
+#  How it works
+# ====================================================================================================
+
+How SPLITi works · Pay in 3, 4 or 6
+> Comment marche SPLITi · Payez en 3, 4 ou 6 fois
+From checkout to the final payment: how SPLITi splits your purchase into interest-free payments.
+> De l'achat au dernier paiement : comment SPLITi répartit votre achat en paiements sans intérêts.
+Split the cost.
+> Le même prix,
+Keep the price.
+> en plusieurs fois.
+From checkout to the last payment, here is exactly what happens and what it costs you. Spoiler: nothing extra.
+> De l'achat au dernier paiement, voici exactement ce qui se passe et ce que cela vous coûte. Spoiler : rien de plus.
+2,400 MAD becomes 4 payments of 600 MAD, every 2 weeks.
+> 2 400 MAD deviennent 4 paiements de 600 MAD, toutes les 2 semaines.
+2,400 MAD becomes {n} payments of {each} MAD, every 2 weeks.
+> 2 400 MAD deviennent {n} paiements de {each} MAD, toutes les 2 semaines.
+2,400 MAD becomes {n} payments of {each} MAD, monthly.
+> 2 400 MAD deviennent {n} paiements de {each} MAD, chaque mois.
+{n} weeks
+> {n} semaines
+{n} month
+> {n} mois
+{n} months
+> {n} mois
+
+Five steps,
+> Cinq étapes,
+start to finish.
+> du début à la fin.
+Choose SPLITi at checkout
+> Choisissez SPLITi au paiement
+Shop at any partner store, online or in-store. Select "Pay with SPLITi". No card details to type, no forms to fill.
+> Achetez chez un partenaire, en ligne ou en magasin. Sélectionnez « Payer avec SPLITi ». Aucune carte à saisir, aucun formulaire à remplir.
+Verify and get a decision
+> Confirmez et recevez la réponse
+Confirm your phone number with a 4-digit code. We run a soft check, which never affects your credit score, and you get an answer in seconds.
+> Confirmez votre numéro avec un code à 4 chiffres. Nous faisons une simple vérification, sans aucun effet sur votre score de crédit, et vous avez la réponse en quelques secondes.
+Pick the plan that suits you
+> Choisissez le rythme qui vous va
+Pay in 3, 4 or 6. You always see every date and every amount before you confirm.
+> En 3, 4 ou 6 fois. Vous voyez toujours chaque date et chaque montant avant de confirmer.
+Pay a share today, the rest later
+> Une part aujourd'hui, le reste plus tard
+The first payment is charged at checkout. The others are collected automatically, with reminders 3 days and 1 day before.
+> Le premier paiement est prélevé à l'achat. Les autres suivent automatiquement, avec un rappel 3 jours, puis 1 jour avant.
+3 days before
+> 3 jours avant
+1 day before
+> 1 jour avant
+Done, or pay off early
+> C'est fini, ou plus tôt si vous voulez
+After the last payment the plan closes and your limit is restored. Clear it sooner in one tap, with no penalty.
+> Après le dernier paiement, l'achat est soldé et vous retrouvez votre plafond. Vous pouvez aussi tout solder plus tôt, en un geste et sans pénalité.
+Paid in full
+> Tout est payé
+your limit is back
+> plafond retrouvé
+
+Three plans.
+> Trois rythmes.
+Same price.
+> Un seul prix.
+Frequency
+> Fréquence
+Due today
+> À payer aujourd'hui
+Interest
+> Intérêts
+Fees when on time
+> Frais si vous payez à l'heure
+Typical basket
+> Panier habituel
+200 to 5,000 MAD
+> 200 à 5 000 MAD
+200 to 10,000 MAD
+> 200 à 10 000 MAD
+1,000 to 20,000 MAD
+> 1 000 à 20 000 MAD
+<th scope="row">Pay early</th>
+> <th scope="row">Payer plus tôt</th>
+Anytime, free
+> Sans frais
+Proposed plan structure for the Tangier pilot. Limits shown are indicative.
+> Formules proposées pour le pilote à Tanger. Les plafonds affichés sont indicatifs.
+Aged 18 or over
+> 18 ans ou plus
+Valid national ID (CIN)
+> Carte d'identité (CIN) valide
+Moroccan mobile number
+> Numéro de mobile marocain
+If you miss a payment
+> Si vous ratez un paiement
+We retry the payment, send a reminder and pause new purchases until you are back on track. We never add interest.
+> Nous réessayons le paiement, envoyons un rappel et suspendons les nouveaux achats jusqu'à ce que tout soit à jour. Nous n'ajoutons jamais d'intérêts.
+Retry
+> Nouvel essai
+Reminder
+> Rappel
+Pause
+> Pause
+Proposed policy:
+> Politique proposée :
+a flat late fee of 29 MAD per missed payment, capped at 10% of the order value. Always shown before you confirm.
+> 29 MAD de frais de retard par paiement manqué, plafonnés à 10 % du montant de la commande. Toujours affichés avant de confirmer.
+
+
+# ====================================================================================================
+#  Shop
+# ====================================================================================================
+
+Shop with SPLITi · Partner stores
+> Acheter avec SPLITi · Boutiques partenaires
+Browse the partner stores where you can split your purchase into 3, 4 or 6 payments.
+> Découvrez les boutiques partenaires où régler vos achats en 3, 4 ou 6 fois.
+Find your store.
+> Trouvez votre boutique.
+Everything you love, split your way. Search partner stores or filter by category.
+> Tout ce que vous aimez, à votre rythme. Cherchez une boutique ou filtrez par catégorie.
+Stores or categories
+> Boutique ou catégorie
+Search
+> Chercher
+Categories
+> Catégories
+All
+> Tout
+Partner stores
+> Boutiques partenaires
+12 stores
+> 12 boutiques
+{n} store
+> {n} boutique
+{n} stores
+> {n} boutiques
+Pay in 4 · up to 10,000 MAD
+> En 4 fois · jusqu'à 10 000 MAD
+Pay in 6 · up to 20,000 MAD
+> En 6 fois · jusqu'à 20 000 MAD
+Pay in 3 · Pay in 4
+> En 3 ou 4 fois
+Pay in 4 · Pay in 6
+> En 4 ou 6 fois
+Pay in 3 · Pay in 6
+> En 3 ou 6 fois
+No stores found
+> Aucune boutique trouvée
+Try another search or category.
+> Essayez une autre recherche ou une autre catégorie.
+Demo catalogue. The partner brands shown are illustrative for the prototype.
+> Catalogue de démonstration. Les marques partenaires sont données à titre d'exemple pour le prototype.
+Own a store?
+> Vous avez une boutique ?
+Join SPLITi and get paid upfront.
+> Rejoignez SPLITi : vos ventes vous sont payées comptant.
+
+# words people may type in the search, never shown
+sneakers shoes
+> baskets sneakers chaussures
+dress clothes
+> robe vêtements habits
+headphones audio laptop phone
+> casque audio ordinateur téléphone électronique
+perfume fragrance skincare
+> parfum soin
+sofa furniture decor
+> canapé meuble déco décoration
+glasses sunglasses
+> lunettes de soleil optique
+ceramics cups tableware
+> céramique tasses vaisselle
+watch phone gadget
+> montre téléphone gadget électronique
+heels kaftan shoes
+> talons escarpins caftan chaussures
+bike bicycle
+> vélo bicyclette
+oil serum skincare
+> huile sérum soin
+running backpack
+> course sac à dos
+
+
+# ====================================================================================================
+#  For business
+# ====================================================================================================
+
+SPLITi for business · Bigger baskets, paid upfront
+> SPLITi pour les marchands · Vendez plus, encaissez vite
+Offer buy now, pay later. Higher order value, better conversion, settled within days, zero credit risk.
+> Proposez le paiement en plusieurs fois. Panier moyen plus élevé, meilleure conversion, versement en quelques jours, zéro risque de crédit.
+Offer SPLITi and get paid the full amount within days. We carry the credit risk. You get more customers and larger orders.
+> Proposez SPLITi et recevez le montant total en quelques jours. Nous prenons le risque de crédit. Vous gagnez des clients et des commandes plus importantes.
+A shopkeeper at the counter, shown in four rising columns
+> Une personne derrière son comptoir, montrée en quatre colonnes de plus en plus hautes
++32% order value
+> +32 % de panier moyen
+our pilot target
+> notre objectif pour le pilote
+
+Everything you need to sell more.
+> Tout ce qu'il faut à votre boutique.
+Grow order value
+> Un panier moyen qui monte
+Customers spend more when the price is split into small, predictable payments.
+> Les clients dépensent plus quand le prix est réparti en petits paiements prévisibles.
+Online and in-store
+> En ligne et en magasin
+One integration for your website, and a QR flow for your physical counter.
+> Une seule intégration pour votre site, et un QR code pour votre comptoir.
+Paid upfront
+> Payé comptant
+You receive the full amount, minus our fee, within days, not weeks.
+> Vous recevez le montant total, moins notre commission, en quelques jours, pas en quelques semaines.
+Zero credit risk
+> Zéro risque de crédit
+We assess shoppers and absorb any non-payment. You never chase a customer.
+> Nous évaluons les clients et absorbons les impayés. Vous n'avez jamais personne à relancer.
+New customers
+> De nouveaux clients
+Get discovered in the SPLITi app by shoppers actively looking to buy.
+> Votre boutique apparaît dans l'app SPLITi, devant des clients prêts à acheter.
+Simple dashboard
+> Un tableau de bord simple
+Track orders, settlements and refunds in one clear back-office.
+> Suivez commandes, versements et remboursements dans un seul espace clair.
+Order #48213
+> N° 48213
+Order #48214
+> N° 48214
+Order #48215
+> N° 48215
+Settled
+> Versé
+Arriving T+2
+> Prévu à J+2
+Refunded
+> Remboursé
+
+How you
+> Comment l'argent
+get paid.
+> vous arrive.
+Customer checks out
+> Le client passe commande
+They choose SPLITi, verify, and pick a plan in under a minute.
+> Il choisit SPLITi, confirme son numéro et son rythme en moins d'une minute.
+You ship as usual
+> Vous expédiez comme d'habitude
+Nothing changes in your fulfilment. Order confirmation arrives instantly.
+> Rien ne change dans votre logistique. La confirmation de commande arrive aussitôt.
+We settle in full
+> Nous versons la totalité
+The order value, minus our fee, lands in your account at T+2.
+> Le montant de la commande, moins notre commission, arrive sur votre compte à J+2.
+
+What could SPLITi add to your store?
+> Que peut apporter SPLITi à votre boutique ?
+Move the sliders to your numbers. The estimate uses our target uplift of +24% and a 4% fee on SPLITi orders.
+> Réglez les curseurs selon vos chiffres. L'estimation part de notre objectif de +24 % et d'une commission de 4 % sur les commandes SPLITi.
+Monthly online sales
+> Ventes en ligne par mois
+Orders paid with SPLITi
+> Commandes payées avec SPLITi
+Extra monthly sales
+> Ventes en plus par mois
+SPLITi fees
+> Commission SPLITi
+Net extra per month
+> Gain net par mois
+About <span id="roiAnnual">
+> Environ <span id="roiAnnual">
+MAD per year. Illustrative estimate, not a guarantee.
+> MAD par an. Estimation indicative, sans garantie.
+
+Simple. Transparent.
+> Des tarifs clairs, sans surprise.
+Starter
+> Essentiel
+per order
+> par commande
+No setup or monthly fees
+> Ni frais d'installation, ni abonnement
+Pay in 3, 4 and 6
+> En 3, 4 et 6 fois
+Settlement at T+2
+> Versement à J+2
+Growth
+> Croissance
+Above 500,000 MAD a month
+> Au-delà de 500 000 MAD par mois
+Featured in the SPLITi app
+> Mise en avant dans l'app SPLITi
+Dedicated account manager
+> Un interlocuteur dédié
+Enterprise
+> Entreprise
+Custom
+> Sur devis
+built around your volume
+> selon votre volume
+Volume-based pricing
+> Tarif adapté au volume
+Custom integration support
+> Aide à l'intégration sur mesure
+Co-marketing campaigns
+> Campagnes marketing communes
+Proposed pricing model for discussion; final rates to be confirmed per merchant.
+> Modèle tarifaire proposé pour discussion ; taux définitifs à confirmer avec chaque marchand.
+
+Live in an afternoon.
+> En ligne en un après-midi.
+One API call creates a checkout session. Ready-made plugins for popular e-commerce platforms are on our roadmap.
+> Un seul appel d'API crée une session de paiement. Des modules prêts à l'emploi pour les principales plateformes de vente en ligne sont sur notre feuille de route.
+REST API and webhooks
+> API REST et webhooks
+Sandbox with test cards
+> Environnement de test avec cartes fictives
+Drop-in "Pay with SPLITi" button
+> Bouton « Payer avec SPLITi » prêt à poser
+Code example
+> Exemple de code
+// Add SPLITi to your checkout
+> // Ajoutez SPLITi à votre page de paiement
+
+Become a
+> Devenez
+partner.
+> partenaire.
+Tell us about your store. Our partnerships team replies within two business days.
+> Parlez-nous de votre boutique. Notre équipe partenariats répond sous deux jours ouvrés.
+Business name
+> Nom de l'entreprise
+Work email
+> E-mail professionnel
+Select a range
+> Choisissez une tranche
+Under 100,000 MAD
+> Moins de 100 000 MAD
+100,000 to 500,000 MAD
+> De 100 000 à 500 000 MAD
+Above 500,000 MAD
+> Plus de 500 000 MAD
+Send application
+> Envoyer la demande
+Thank you!
+> Merci !
+Your confirmation will appear here. This is a prototype, so nothing was sent.
+> Votre confirmation s'affichera ici. Ceci est un prototype : rien n'a été envoyé.
+
+
+# ====================================================================================================
+#  The app
+# ====================================================================================================
+
+The SPLITi app · Every plan, one pocket
+> L'app SPLITi · Vos achats, dans la poche
+Track payments, pay early, scan in-store and discover partner deals in the SPLITi app.
+> Suivez vos paiements, payez plus tôt, scannez en magasin et découvrez les offres partenaires dans l'app SPLITi.
+Your limit, your schedule and your stores, all in one place. Tap through the phone to explore it.
+> Votre plafond, vos échéances et vos boutiques, au même endroit. Touchez le téléphone pour l'explorer.
+Everything
+> Tout est là,
+in your pocket.
+> dans votre poche.
+See your limit
+> Voyez votre plafond
+Know exactly what you can spend before you shop.
+> Sachez exactement ce que vous pouvez dépenser avant d'acheter.
+Notifications 3 days and 1 day before every payment.
+> Une notification 3 jours, puis 1 jour avant chaque paiement.
+Clear a plan in one tap, with no penalty.
+> Soldez un achat en un geste, sans pénalité.
+Scan and pay <br>in-store
+> Scannez, payez <br>en magasin
+Show a QR code at the till and split on the spot.
+> Présentez un QR code en caisse et réglez en plusieurs fois, sur place.
+600.00 refunded
+> 600,00 rendus
+cancelled
+> annulé
+Track refunds and see plans cancel automatically.
+> Suivez vos remboursements. Les paiements restants s'annulent tout seuls.
+<span>Pay in 4</span>{{parts:4:1:80}}<span lang="ar">قسّمها على 4</span>{{parts:4:2:80}}<span lang="fr">Payez en 4 fois</span>{{parts:4:3:80}}
+> <span>Payez en 4 fois</span>{{parts:4:1:80}}<span lang="ar">قسّمها على 4</span>{{parts:4:2:80}}<span lang="en">Pay in 4</span>{{parts:4:3:80}}
+Three languages
+> Trois langues
+English, <span lang="ar">العربية</span> and <span lang="fr">Français</span>, planned for launch.
+> Français, <span lang="ar">العربية</span> et <span lang="en">English</span>, prévus pour le lancement.
+Get SPLITi
+> Soyez là
+when we launch.
+> au lancement.
+Join the waitlist for early access in Tangier.
+> Inscrivez-vous sur la liste d'attente pour un accès anticipé à Tanger.
+
+
+# ====================================================================================================
+#  Help center
+# ====================================================================================================
+
+SPLITi Help Center
+> Centre d'aide SPLITi
+Answers about payments, eligibility, returns and security.
+> Des réponses sur les paiements, les conditions, les retours et la sécurité.
+How can
+> Besoin
+we help?
+> d'aide ?
+Search help
+> Chercher dans l'aide
+Late payment, refund, limit
+> Retard, remboursement, plafond
+Topics
+> Thèmes
+Getting started
+> Pour commencer
+Payments
+> Paiements
+What is SPLITi?
+> Qu'est-ce que SPLITi ?
+SPLITi lets you split a purchase into 3, 4 or 6 interest-free payments at partner stores, online and in-store.
+> SPLITi vous permet de régler un achat en 3, 4 ou 6 fois, sans intérêts, dans les boutiques partenaires, en ligne et en magasin.
+How is my spending limit set?
+> Comment mon plafond est-il fixé ?
+New users start with a modest limit. It grows as you pay on time, and you can always see it in the app before you shop.
+> Au début, le plafond est modeste. Il augmente quand vous payez à temps, et vous pouvez toujours le consulter dans l'app avant d'acheter.
+No. Every plan is 0% interest. Pay on time and you pay exactly the price you saw at checkout.
+> Non. Tous les paiements sont à 0 % d'intérêts. Payez à temps et vous payez exactement le prix affiché au moment de l'achat.
+When are payments taken?
+> Quand les paiements sont-ils prélevés ?
+The first payment is charged at checkout. The rest are collected automatically from your saved card on the due dates, with reminders 3 days and 1 day before.
+> Le premier est prélevé à l'achat. Les autres le sont automatiquement sur votre carte enregistrée, aux dates prévues, avec un rappel 3 jours, puis 1 jour avant.
+We retry the payment and pause new purchases until you are back on track. A small, capped late fee may apply and is always shown upfront.
+> Nous réessayons le paiement et suspendons les nouveaux achats jusqu'à ce que tout soit à jour. De petits frais de retard, plafonnés, peuvent s'appliquer ; ils sont toujours annoncés à l'avance.
+Can I pay early?
+> Puis-je payer plus tôt ?
+Yes. One tap in the app, any time, with no penalty. Your limit is restored immediately.
+> Oui. En un geste dans l'app, à tout moment et sans pénalité. Vous retrouvez votre plafond immédiatement.
+Can I return something bought with SPLITi?
+> Puis-je retourner un article acheté avec SPLITi ?
+Yes. Once the store processes your return, we refund what you've paid and cancel the remaining payments.
+> Oui. Dès que la boutique a traité votre retour, nous remboursons ce que vous avez payé et annulons les paiements restants.
+My item never arrived. What now?
+> Je n'ai jamais reçu ma commande. Que faire ?
+Report it in the app. We pause your upcoming payments while we investigate with the store.
+> Signalez-le dans l'app. Nous mettons vos prochains paiements en pause pendant que nous enquêtons avec la boutique.
+Will applying affect my credit score?
+> Ma demande affecte-t-elle mon score de crédit ?
+No. Applying uses a soft check that does not affect your score.
+> Non. C'est une simple vérification, sans effet sur votre score.
+How is my data protected?
+> Comment mes données sont-elles protégées ?
+Data is encrypted in transit and at rest, and handled in line with Moroccan data-protection law (Law 09-08). See our
+> Vos données sont chiffrées pendant leur transfert et leur stockage, et traitées dans le respect de la loi marocaine sur la protection des données (loi 09-08). Consultez notre
+security page
+> page sécurité
+No results
+> Aucun résultat
+Try different words, or contact us below.
+> Essayez d'autres mots, ou écrivez-nous ci-dessous.
+Still need help?
+> Toujours besoin d'aide ?
+Our support team replies within one business day.
+> Notre équipe répond sous un jour ouvré.
+
+# words people may type in the search, never shown
+bnpl instalments buy now pay later
+> bnpl paiement fractionné plusieurs fois échéances
+eligibility requirements age documents
+> conditions éligibilité âge majeur documents
+credit ceiling amount increase
+> limite montant crédit augmenter
+fees cost free price
+> frais coût gratuit prix taux
+dates schedule debit instalments
+> dates calendrier prélèvement débit échéance
+late payment delay overdue penalty
+> retard impayé pénalité échéance
+advance settle repay
+> avance anticipé solder rembourser
+refund exchange money back
+> remboursement échange annulation
+delivery lost missing parcel order refund
+> livraison colis perdu litige remboursement
+soft check bureau refused
+> vérification bureau refus dossier
+privacy encryption security
+> confidentialité chiffrement sécurité vie privée
+
+
+# ====================================================================================================
+#  About
+# ====================================================================================================
+
+About SPLITi · Flexible payments for Morocco
+> À propos de SPLITi · Le paiement flexible au Maroc
+Our mission, values and roadmap to make flexible, honest payments available across Morocco.
+> Notre mission, nos valeurs et notre feuille de route pour un paiement flexible et honnête, partout au Maroc.
+Flexible payments,
+> Le paiement flexible,
+made honest.
+> version honnête.
+SPLITi is a buy now, pay later concept born in Tangier. We believe spreading a cost should never cost extra.
+> SPLITi est un concept de paiement en plusieurs fois né à Tanger. Pour nous, étaler une dépense ne devrait jamais coûter plus cher.
+Blue houses climbing a hillside in Chefchaouen
+> Maisons bleues à flanc de colline, à Chefchaouen
+A rider and a loaded mule in a sunlit medina lane
+> Une personne et une mule chargée dans une ruelle ensoleillée de la médina
+Woven red carpets hung out above a busy market
+> Tapis rouges tissés, suspendus au-dessus d'un marché animé
+An earthen kasbah beside a palm grove, with mountains behind
+> Une kasbah en terre au bord d'une palmeraie, devant les montagnes
+Cash on delivery isn't the only option.
+> Le paiement à la livraison n'est pas la seule option.
+Moroccan shoppers are moving online, but many still rely on cash on delivery or credit that is slow and costly. SPLITi offers a simple alternative: small, transparent payments with no interest, built for a mobile-first generation and for the merchants who serve them.
+> Au Maroc, on achète de plus en plus en ligne, mais beaucoup comptent encore sur le paiement à la livraison ou sur un crédit lent et coûteux. SPLITi propose une alternative simple : de petits paiements transparents, sans intérêts, pensés pour une génération qui fait tout sur mobile et pour les marchands qui la servent.
+What we
+> Ce qui compte
+stand for.
+> pour nous.
+Radical clarity
+> Une clarté totale
+Every date and amount shown before you commit.
+> Chaque date et chaque montant affichés avant de vous engager.
+Care over clicks
+> L'attention avant les clics
+Limits that protect, not tempt.
+> Des plafonds qui protègent, sans pousser à la dépense.
+Trust by default
+> La confiance par défaut
+Security and privacy are never optional.
+> La sécurité et la vie privée ne sont jamais en option.
+Local first
+> Le local d'abord
+Built in Morocco, in Arabic, French and English.
+> Conçu au Maroc, en arabe, en français et en anglais.
+Where we're
+> Où nous
+going.
+> allons.
+A focused, step-by-step rollout, starting in our home city.
+> Un déploiement étape par étape, en commençant par notre ville.
+Phase 1 · Pilot
+> Phase 1 · Pilote
+Tangier
+> Tanger
+Onboard first partner stores, validate approval, repayment and merchant uplift.
+> Accueillir les premières boutiques, valider les accords, les remboursements et les gains pour les marchands.
+Phase 2 · Scale
+> Phase 2 · Déploiement
+Morocco
+> Maroc
+Casablanca, Rabat, Marrakech. E-commerce plugins and in-store QR.
+> Casablanca, Rabat, Marrakech. Modules e-commerce et QR code en magasin.
+Phase 3 · Expand
+> Phase 3 · Expansion
+Wider MENA
+> Région MENA
+New markets, new plan types and a SPLITi card.
+> De nouveaux marchés, de nouvelles formules et une carte SPLITi.
+Want to talk?
+> Envie d'en parler ?
+Partnerships, press or questions, we'd love to hear from you.
+> Partenariat, presse ou simple question : écrivez-nous.
+
+
+# ====================================================================================================
+#  Security
+# ====================================================================================================
+
+Security and responsible use · SPLITi
+> Sécurité et usage responsable · SPLITi
+How SPLITi protects your data and encourages responsible spending.
+> Comment SPLITi protège vos données et encourage des dépenses responsables.
+Safe by
+> Sûr dès
+design.
+> le départ.
+Your money and your data deserve more than promises. Here is how we protect both.
+> Votre argent et vos données méritent mieux que des promesses. Voici comment nous les protégeons.
+One-time code
+> Code à usage unique
+sent to your phone
+> envoyé sur votre téléphone
+It's really you
+> C'est bien vous
+phone verified
+> téléphone vérifié
+Card details hidden
+> Carte bien cachée
+stores never see them
+> les boutiques ne la voient jamais
+Encryption everywhere
+> Tout est chiffré
+Data is encrypted in transit and at rest. Card details are tokenised, so stores never see them.
+> Les données sont chiffrées pendant leur transfert et leur stockage. Celles de votre carte sont remplacées par un jeton : les boutiques ne les voient jamais.
+Verified every time
+> Vérifié à chaque fois
+Phone verification and one-time codes protect each purchase.
+> La vérification du téléphone et un code à usage unique protègent chaque achat.
+Privacy first
+> La vie privée d'abord
+Designed in line with Moroccan data-protection law (Law 09-08, CNDP). We never sell your data.
+> Conçu dans le respect de la loi marocaine sur la protection des données (loi 09-08, CNDP). Nous ne vendons jamais vos données.
+Soft checks only
+> De simples vérifications
+Applying never impacts your credit score.
+> Votre demande n'affecte jamais votre score de crédit.
+Fraud monitoring
+> La fraude sous surveillance
+Real-time risk signals detect unusual activity before it costs you.
+> Des signaux en temps réel repèrent toute activité inhabituelle avant qu'elle ne vous coûte.
+Item never arrived? Payments pause while we resolve it.
+> Colis jamais arrivé ? Les paiements sont en pause, le temps de régler le problème.
+Spend with confidence.
+> Dépensez en toute confiance.
+Flexible payments should help, never trap. We build guardrails into the product.
+> Payer en plusieurs fois doit aider, jamais piéger. Des garde-fous font partie du produit.
+Small starting limits
+> Un petit plafond au départ
+New users start low and grow with good behaviour.
+> On commence bas, puis le plafond augmente avec les paiements à l'heure.
+Affordability checks
+> Des achats à votre portée
+We assess every purchase against your repayment history.
+> Nous évaluons chaque achat selon votre historique de paiement.
+Clear reminders
+> Des rappels clairs
+Notifications before every due date.
+> Une notification avant chaque échéance.
+Capped late fees, never interest
+> Frais de retard plafonnés, jamais d'intérêts
+Costs are always shown upfront and never compound.
+> Les frais sont toujours annoncés à l'avance et ne font jamais boule de neige.
+Pause and pay early
+> Pause ou paiement anticipé
+Take control any time from the app.
+> Gardez la main à tout moment, depuis l'app.
+
+
+# ====================================================================================================
+#  Terms and privacy
+# ====================================================================================================
+
+Terms and privacy · SPLITi
+> Conditions et vie privée · SPLITi
+Summary terms and privacy notice for the SPLITi prototype.
+> Résumé des conditions et de la politique de confidentialité du prototype SPLITi.
+On this page
+> Sur cette page
+Terms of use
+> Conditions d'utilisation
+Privacy notice
+> Vie privée
+Terms and privacy
+> Conditions et vie privée
+SPLITi is a concept prototype. The summaries below are placeholders and will be replaced by reviewed legal documents before launch.
+> SPLITi est un prototype de concept. Les résumés ci-dessous sont provisoires et seront remplacés par des documents juridiques validés avant le lancement.
+Terms of use (summary)
+> Conditions d'utilisation (résumé)
+SPLITi is available to residents aged 18+. Plans are interest-free when paid on time. Late fees, if any, are disclosed before you confirm a purchase. You may repay early at no cost.
+> SPLITi est ouvert aux personnes de 18 ans ou plus résidant au Maroc. Les paiements réglés à temps sont sans intérêts. Les éventuels frais de retard sont indiqués avant la confirmation de l'achat. Vous pouvez rembourser plus tôt, sans frais.
+Privacy notice (summary)
+> Vie privée (résumé)
+We collect only the data needed to verify you and process payments. Data is encrypted, never sold, and handled in line with Moroccan data-protection law (Law 09-08). You may request access or deletion at any time.
+> Nous ne collectons que les données nécessaires pour vérifier votre identité et traiter les paiements. Elles sont chiffrées, jamais vendues, et traitées dans le respect de la loi marocaine sur la protection des données (loi 09-08). Vous pouvez demander à y accéder ou à les faire supprimer à tout moment.
+
+
+# ====================================================================================================
+#  Checkout demo
+# ====================================================================================================
+
+Checkout demo · Pay with SPLITi
+> Démo de paiement · Payer avec SPLITi
+Try the SPLITi checkout: verify, choose a plan and split a 2,400 MAD order. No real payment is made.
+> Essayez le paiement SPLITi : confirmez, choisissez votre rythme et réglez une commande de 2 400 MAD en plusieurs fois. Aucun paiement réel.
+Interactive demo.
+> Démo interactive.
+This simulates a partner store's checkout. Pick SPLITi, then follow the steps. The code is pre-filled and no real payment is made.
+> Voici la page de paiement d'une boutique partenaire. Choisissez SPLITi, puis suivez les étapes. Le code est déjà rempli et aucun paiement réel n'est effectué.
+Payment
+> Paiement
+Choose how you'd like to pay.
+> Choisissez votre moyen de paiement.
+Payment method
+> Moyen de paiement
+Pay in 4, interest-free
+> En 4 fois, sans intérêts
+4 payments of 600.00 MAD, no fees
+> 4 paiements de 600,00 MAD, sans frais
+Unavailable for this order
+> Indisponible pour cette commande
+Pay 2,400.00 MAD
+> Payer 2 400,00 MAD
+This demo needs JavaScript. Turn it on in your browser to walk through the four steps.
+> Cette démo a besoin de JavaScript. Activez-le dans votre navigateur pour suivre les étapes.
+Order summary
+> Récapitulatif de la commande
+Runner One sneaker in white, teal, purple and red
+> Basket Runner One blanche, bleu canard, violette et rouge
+Runner One, multicolour
+> Runner One, multicolore
+Size 42 · Qty 1
+> Pointure 42 · Qté 1
+2,350.00 + 50.00 delivery
+> 2 350,00 + 50,00 de livraison
+Subtotal
+> Sous-total
+Delivery
+> Livraison
+Pay with SPLITi, demo
+> Payer avec SPLITi, démo
+Close
+> Fermer
+We sent a 4-digit code to
+> Nous avons envoyé un code à 4 chiffres au
+Digit 1
+> Chiffre 1
+Digit 2
+> Chiffre 2
+Digit 3
+> Chiffre 3
+Digit 4
+> Chiffre 4
+Demo code, already filled in. Resend in
+> Code de démo, déjà rempli. Nouvel envoi dans
+Verify
+> Confirmer
+Plan
+> Rythme de paiement
+{every} · 0% interest
+> Sans intérêts
+MAD {per}
+> MAD {per}
+per month
+> par mois
+Demo card •••• 4417
+> Carte de démo •••• 4417
+Pay
+> Payer
+MAD today
+> MAD aujourd'hui
+Back
+> Retour
+Split. Done.
+> Et voilà.
+Your demo order is confirmed. The next payment of
+> Votre commande de démonstration est confirmée. Le prochain paiement de
+is due in 2 weeks
+> est prévu dans 2 semaines
+is due in 1 month
+> est prévu dans 1 mois
+Back to store
+> Retour à la boutique
+See it in the SPLITi app
+> Voir dans l'app SPLITi
+
+
+# ====================================================================================================
+#  Messages that appear for a moment
+# ====================================================================================================
+
+Please enter a valid email address.
+> Merci d'indiquer une adresse e-mail valide.
+That address works. This is a prototype, so nothing was sent.
+> Cette adresse est valide. Ceci est un prototype : rien n'a été envoyé.
+All fields look good. This is a prototype, so nothing was sent.
+> Tout est bien rempli. Ceci est un prototype : rien n'a été envoyé.
+Card payment is not part of this demo. Try SPLITi.
+> Le paiement par carte ne fait pas partie de la démo. Essayez SPLITi.
+Enter all 4 digits to continue.
+> Saisissez les 4 chiffres pour continuer.
+
+
+# ====================================================================================================
+#  Names that stay the same
+# ====================================================================================================
+
+= SPLIT
+= i
+= EN
+= English
+= Français
+= hello@spliti.example
+= Runner One
+= Amine B.
+= A
+= App Store
+= Google Play
+
+= Atlas Kicks
+= Maison Rif
+= Volta Tech
+= Sahara Beauty
+= Medina Home
+= Kasbah Optics
+= Zellige & Co
+= Pixel Souk
+= Kaftan Studio
+= Tanja Cycles
+= Argan Atelier
+= Rif Run Club
+
+= ATLAS KICKS
+= maison rif
+= volta
+= tech
+= SAHARA BEAUTY
+= PIXEL
+= SOUK
+= KAFTAN STUDIO
+= RIF RUN CLUB
