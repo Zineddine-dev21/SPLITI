@@ -1,25 +1,14 @@
-<div style="flex:1 1 420px;min-width:0">
-<div class="eyebrow">Plan calculator</div>
-<h2 class="disp h2" style="margin-top:20px;font-size:clamp(42px,5.4vw,82px)">See exactly<br>what you pay.</h2>
-<p class="lead" style="margin-top:24px;max-width:440px">Slide to your basket size and pick a plan. What you see is what you pay — no interest, no fees when you pay on time.</p>
-<div style="margin-top:52px">
-<div style="display:flex;justify-content:space-between;align-items:baseline"><label for="amt" style="font-size:14px;color:var(--muted-d)">Purchase amount</label><div class="mono" style="font-size:32px;font-weight:600"><span id="amtOut">2,400</span> <span style="font-size:16px;color:var(--muted-d)">MAD</span></div></div>
-<input id="amt" type="range" min="200" max="20000" step="100" value="2400" style="margin-top:20px">
-<div class="mono" style="display:flex;justify-content:space-between;margin-top:12px;font-size:13px;color:var(--muted-d)"><span>200</span><span>20,000</span></div></div>
-<div style="margin-top:36px"><div style="font-size:14px;color:var(--muted-d)">Plan</div>
-<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px" role="group" aria-label="Choose a plan">
-<button type="button" class="pill plan-btn" data-plan="p3">Pay in 3</button><button type="button" class="pill plan-btn on" data-plan="p4">Pay in 4</button><button type="button" class="pill plan-btn" data-plan="p6">Pay in 6</button></div></div>
-</div>
-<div style="flex:1 1 420px;min-width:0;background:rgba(255,255,255,.05);border-radius:28px;padding:clamp(24px,3vw,40px);border:1px solid var(--line-d);backdrop-filter:blur(8px)">
-<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px"><div>
-<div id="planName" style="font-size:14px;color:var(--muted-d)">Pay in 4 · every 2 weeks</div>
-<div id="perOut" class="mono" style="font-size:clamp(44px,5vw,64px);font-weight:600;line-height:1;margin-top:12px;color:var(--mint)">600.00</div>
-<div style="font-size:14px;color:var(--muted-d);margin-top:10px">MAD × <span id="nOut">4</span> payments, <span id="cadOut">every 2 weeks</span></div></div>
-<span class="tag tag-d">0% APR</span></div>
-<div class="hr"></div>
-<div id="sched" style="display:flex;flex-direction:column;gap:4px" aria-live="polite"></div>
-<div class="hr" style="margin:20px 0"></div>
-<div style="display:flex;justify-content:space-between;font-size:15px"><span style="color:var(--muted-d)">Total</span><span class="mono" style="font-weight:600"><span id="totOut">2,400</span> MAD</span></div>
-<div style="display:flex;justify-content:space-between;font-size:15px;margin-top:10px"><span style="color:var(--muted-d)">Interest &amp; fees</span><span class="mono" style="font-weight:600;color:var(--mint)">0.00 MAD</span></div>
-<a class="btn btn-mint btn-block" href="checkout.html" style="margin-top:28px">Try it at checkout</a>
-</div>
+<div class="head"><h2 class="h2" data-split>See exactly <br>what you pay.</h2>
+<p class="lead" data-r>Slide to your basket size and pick a plan. What you see is what you pay: no interest, no fees when you pay on time.</p></div>
+<div class="calc-amt" aria-hidden="true"><span id="amtOut">2,400</span><small>MAD</small></div>
+<div class="rng" id="rng"><label class="sr" for="amt">Purchase amount in MAD</label>
+<div class="rng-t"><i></i></div>
+<input id="amt" type="range" min="200" max="20000" step="100" value="2400">
+<div class="rng-k" aria-hidden="true"><span id="thumb">{{parts:4:1:70}}</span></div></div>
+<div class="rng-l num" aria-hidden="true"><span>200 MAD</span><span>20,000 MAD</span></div>
+<div class="calc-mid"><div class="seg" role="group" aria-label="Choose a plan"><span class="thumb" aria-hidden="true"></span>
+<button type="button" class="plan-btn" data-plan="p3" aria-pressed="false">Pay in 3</button><button type="button" class="plan-btn on" data-plan="p4" aria-pressed="true">Pay in 4</button><button type="button" class="plan-btn" data-plan="p6" aria-pressed="false">Pay in 6</button></div>
+<p class="num"><span class="sr" id="planName">Pay in 4 · every 2 weeks</span><b><span id="nOut">4</span> payments of <span id="perOut">600.00</span> MAD</b>, <span id="cadOut">every 2 weeks</span></p></div>
+<ol class="blks" id="sched" data-n="4"><li class="blk"><span>Today</span><b>600.00</b></li><li class="blk"><span>In 2 weeks</span><b>600.00</b></li><li class="blk"><span>In 4 weeks</span><b>600.00</b></li><li class="blk"><span>In 6 weeks</span><b>600.00</b></li></ol>
+<div class="calc-f"><dl class="num"><div><dt>Total</dt><dd><span id="totOut">2,400</span> MAD</dd></div><div><dt>Interest and fees</dt><dd>0.00 MAD</dd></div></dl>
+<a class="btn btn-tang" href="checkout.html">Try it at checkout {{ar}}</a></div>
